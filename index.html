@@ -1,0 +1,490 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Site da Calha</title>
+<meta name="description" content="Calha, agência especializada na indústria da arquitetura, design e decor. Branding, estratégia, inteligência de mercado e comunicação.">
+<meta property="og:title" content="Calha · Agência">
+<meta property="og:description" content="Branding, estratégia, inteligência de mercado e comunicação para a indústria da arquitetura, design e decor.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#f3eee2">
+<meta name="claude:search" content="Simulação navegável do site da agência Calha, de branding e comunicação para a indústria da arquitetura, design e decor. A home segue o protótipo da Nathaly: método em quatro etapas, serviços, produtos digitais, a agência, marcas e cadastro. O menu abre as páginas Serviços, Produtos, Agência e Contato, e cada produto digital tem a sua página. Visual editorial em papel claro, títulos em verde-oliva e fotos de objetos.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,300;0,400;0,500;0,700;0,800;1,300&display=swap" rel="stylesheet">
+<style>
+/* Plano: papel claro, texto em tinta escura, títulos e blocos no verde-oliva do protótipo da Nathaly. Rubik em dois registros: caixa alta pesada e texto Light. Fios organizam tudo; cada página de produto troca a tinta. */
+:root{--paper:#f3eee2;--tint:#e2d9c6;--ink:#33331c;--head:#5c6a42;--block:#66613d;--sky:#c8d1d9;--display:'Rubik','Helvetica Neue',Arial,sans-serif;color-scheme:light}
+body[data-page="brand-compass"]{--ink:#6b3a1f;--head:#6b3a1f;--block:#6b3a1f}
+body[data-page="launch-lab"]{--head:#33331c;--block:#33331c}
+body[data-page="beyond-design"]{--ink:#1f4648;--head:#1f4648;--block:#1f4648}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--display);font-size:17px;line-height:1.42;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+img{display:block;max-width:100%}
+figure{margin:0}
+.wrap{padding-inline:clamp(20px,2.8vw,40px)}
+.label{font-size:13px;letter-spacing:.14em;text-transform:uppercase;font-weight:500}
+.giant{margin:0;color:var(--head);font-size:clamp(52px,10.4vw,152px);font-weight:800;text-transform:uppercase;line-height:.84;letter-spacing:-.045em;text-wrap:balance}
+.sech{margin:0;color:var(--head);font-size:clamp(40px,6.6vw,100px);font-weight:800;text-transform:uppercase;line-height:.88;letter-spacing:-.04em;text-wrap:balance;max-width:12em}
+.big{margin:0;color:var(--head);font-size:clamp(34px,4.4vw,62px);font-weight:800;text-transform:uppercase;line-height:.9;letter-spacing:-.035em;text-wrap:balance}
+.mid{margin:0;font-size:clamp(22px,2.3vw,32px);font-weight:500;text-transform:uppercase;line-height:1;letter-spacing:-.02em}
+.lede{margin:0;font-size:clamp(22px,2.3vw,32px);font-weight:300;line-height:1.16;letter-spacing:-.01em}
+.pill{display:inline-flex;align-items:center;justify-content:space-between;gap:44px;min-width:210px;padding:13px 18px;border:1.5px solid currentColor;border-radius:9px;background:none;color:inherit;font:inherit;font-size:15px;letter-spacing:.08em;text-transform:uppercase;cursor:pointer;transition:background .2s,color .2s}
+.pill:hover{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.note{margin:12px 0 0;font-weight:300;min-height:1.5em}
+.page{display:none}.page.on{display:block}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body data-page="home">
+
+<style>
+.top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:18px 40px;padding-block:26px 24px;border-bottom:2px solid var(--ink)}
+.brand{display:flex;flex-direction:column;gap:8px}
+.brand svg{width:152px;height:auto}
+.brand span{font-size:10px;letter-spacing:.28em}
+.menu{display:flex;flex-wrap:wrap;gap:6px 30px}
+.menu a{padding:6px 0;border-bottom:2px solid transparent}
+.menu a:hover,.menu a[aria-current="page"]{border-bottom-color:var(--ink)}
+</style>
+<header class="top wrap">
+<a class="brand" href="#home" aria-label="Calha, página inicial">
+<svg viewBox="-1.6 -1.6 175.2 33.2" fill="none" stroke="currentColor" stroke-width="2.6" aria-hidden="true"><path d="M22.2 5.8 A13 13 0 1 0 22.2 24.2"/><path d="M38 30 V13 A13 13 0 0 1 64 13 V30"/><path d="M76 1.5 V28.8 H96"/><path d="M108 1.5 V30 M134 1.5 V30 M108 15.5 H134"/><path d="M146 30 V13 A13 13 0 0 1 172 13 V30"/></svg>
+<span>AGÊNCIA</span>
+</a>
+<nav class="menu label" aria-label="Páginas">
+<a href="#metodo" data-nav="metodo">Método</a>
+<a href="#servicos" data-nav="servicos">Serviços</a>
+<a href="#produtos" data-nav="produtos">Produtos</a>
+<a href="#agencia" data-nav="agencia">Agência</a>
+<a href="#contato" data-nav="contato">Contato</a>
+</nav>
+</header>
+
+<main>
+
+<!-- HOME, a partir do protótipo da Nathaly -->
+<style>
+.hero{display:flex;flex-wrap:wrap;border-bottom:2px solid var(--ink)}
+.hero-txt{flex:1.6 1 480px;min-width:0;padding-block:56px 56px;display:flex;flex-direction:column;justify-content:space-between;gap:64px}
+.hero-txt .label{max-width:24em;line-height:1.5}
+.hero h1{margin:0;font-size:clamp(40px,6.1vw,92px);font-weight:300;line-height:.98;letter-spacing:-.03em;text-wrap:balance}
+.hero-img{flex:1 1 340px;min-width:0;padding:clamp(20px,2.8vw,40px);border-left:2px solid var(--ink)}
+.hero-img div{position:relative}
+.hero-img img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.hero-img figcaption{padding:16px 0 0;font-size:clamp(16px,1.35vw,19px);line-height:1.26;max-width:26em}
+.sec{padding-block:72px 88px}
+.head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:16px 40px;padding-bottom:26px;border-bottom:3px solid var(--ink)}
+.head .label{padding-bottom:6px}
+.met{display:flex;flex-wrap:wrap;gap:40px 64px;align-items:flex-start;padding-top:36px}
+.met>img{flex:1 1 320px;min-width:0;max-width:620px;aspect-ratio:3/4;object-fit:cover}
+.met-b{flex:1.3 1 440px;min-width:0}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:0 40px;margin-bottom:8px}
+.st{border-top:2px solid var(--ink);padding-block:18px 34px}
+.st h3{margin:0;color:var(--head);font-size:clamp(21px,2vw,27px);font-weight:500;line-height:1.1}
+.st p{margin:10px 0 0;font-weight:300;font-size:clamp(17px,1.4vw,20px);line-height:1.36;max-width:22em}
+.quote{position:relative;isolation:isolate;display:flex;flex-wrap:wrap;gap:40px 64px;align-items:flex-end;justify-content:space-between;margin-top:96px;padding-left:clamp(0px,3vw,48px)}
+.quote::before{content:"";position:absolute;z-index:-1;left:0;top:-44px;width:clamp(140px,17vw,250px);aspect-ratio:1/1.2;background:var(--sky)}
+.quote svg{position:absolute;left:clamp(170px,21vw,330px);top:-64px;width:clamp(110px,13vw,190px);height:auto}
+.quote blockquote{flex:1.8 1 420px;min-width:0;margin:0;max-width:17em;font-style:italic;font-weight:300;font-size:clamp(28px,3.9vw,56px);line-height:1.1;letter-spacing:-.015em}
+.quote img{flex:0 1 300px;min-width:0;width:300px;aspect-ratio:4/5;object-fit:cover}
+.srow{display:flex;flex-wrap:wrap;gap:20px 40px;align-items:flex-start;justify-content:space-between;padding-block:30px 32px;border-bottom:2px solid var(--ink)}
+.srow h3{flex:1.5 1 340px;min-width:0;margin:0;color:var(--head);font-size:clamp(32px,5vw,74px);font-weight:300;text-transform:uppercase;line-height:1.04;letter-spacing:-.02em;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:.1em}
+.srow p{flex:0 1 220px;margin:0;padding-top:10px;font-weight:400;line-height:1.5}
+.srow img{flex:none;width:clamp(96px,11vw,150px);aspect-ratio:7/8;object-fit:cover;transition:transform .25s}
+a.srow:hover img{transform:scale(1.04)}
+.olive{background:var(--block);color:var(--paper)}
+.olive.txt{padding-block:96px 104px}
+.olive.txt p{margin:0;max-width:24em;font-weight:300;font-size:clamp(25px,3.2vw,46px);line-height:1.08;letter-spacing:-.01em}
+.pd{display:flex;flex-wrap:wrap;gap:40px 64px;align-items:flex-start;padding-top:36px}
+.pd-ph{flex:1 1 320px;min-width:0;max-width:600px;position:relative;color:#fff}
+.pd-ph img{width:100%;aspect-ratio:2/3;object-fit:cover}
+.pd-ph figcaption{position:absolute;left:0;right:0;bottom:0;padding:0 22px 26px;display:flex;gap:18px;align-items:flex-end;justify-content:flex-end}
+.pd-ph .b{flex:0 1 13em;margin:0;text-align:right;font-weight:700;font-size:clamp(15px,1.45vw,19px);line-height:1.14}
+.pd-b{flex:1.3 1 440px;min-width:0}
+.pd-b .lede{max-width:22em}
+.cards{display:flex;flex-wrap:wrap;gap:28px 24px;margin-block:44px 36px}
+.card{flex:1 1 150px;min-width:0;max-width:221px}
+.card div{position:relative;color:#fff}
+.card img{width:100%;aspect-ratio:2/3;object-fit:cover;transition:transform .25s}
+.card div{overflow:hidden}
+.card:hover img{transform:scale(1.04)}
+.card span{position:absolute;left:12px;bottom:12px;max-width:6em;font-size:17px;text-transform:uppercase;line-height:1.24;letter-spacing:.02em}
+.card p{margin:12px 0 0;color:var(--head);font-size:15px;line-height:1.3}
+.ag{display:flex;flex-wrap:wrap;gap:36px 64px;align-items:center;padding-top:36px}
+.ag img{flex:0 1 460px;min-width:0;width:460px;aspect-ratio:2/3;object-fit:cover}
+.ag p{flex:1 1 360px;min-width:0;margin:0 0 0 auto;max-width:25em;text-align:right;font-weight:300;font-size:clamp(19px,1.9vw,27px);line-height:1.3}
+.ag p b{font-weight:500}
+.est{margin-top:88px;padding-bottom:16px;border-bottom:3px solid var(--ink)}
+.ag2{display:flex;flex-wrap:wrap;flex-direction:row-reverse;gap:36px 64px;align-items:flex-end;padding-top:36px}
+.ag2 img{flex:1 1 320px;min-width:0;max-width:600px;aspect-ratio:1/1;object-fit:cover}
+.ag2 p{flex:1.2 1 360px;min-width:0;margin:0;text-align:right;color:var(--head);font-weight:300;font-size:clamp(24px,2.9vw,42px);line-height:1.1;letter-spacing:-.01em}
+.roles{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:0 40px;margin-top:56px}
+.roles div{border-top:2px solid var(--ink);padding-block:18px 24px}
+.roles h3{margin:0;color:var(--head);font-size:clamp(20px,1.9vw,25px);font-weight:500;line-height:1.1;max-width:10em}
+.roles p{margin:10px 0 0;font-weight:300;max-width:22em}
+.hist{padding-block:8px 88px}
+.hist .big{padding-bottom:22px;border-bottom:2px solid var(--ink);max-width:none}
+.hist img{width:100%;max-width:980px;margin-top:40px;mix-blend-mode:multiply}
+</style>
+<div class="page on" id="p-home">
+<section class="hero">
+<div class="hero-txt wrap">
+<div class="label">Agência especializada na indústria da arquitetura, design e decor.</div>
+<h1>Branding, estratégia, inteligência de mercado e comunicação.</h1>
+</div>
+<figure class="hero-img"><div><img src="img/w-hero.jpg" alt="Duas cerejas escuras sobre uma bandeja de metal, em fundo cinza-esverdeado"><figcaption>Somos a <b>Calha</b>, uma Agência que acredita na comunicação leve, prática e autêntica, convertendo casualidades em histórias que marcam e conectam.</figcaption></div></figure>
+</section>
+
+<section class="sec wrap" id="metodo">
+<div class="head"><h2 class="sech">O método</h2></div>
+<div class="met">
+<img src="img/w-metodo.jpg" alt="Objetos de mesa sobre fundo rosado: bandeja de cerâmica com amostras de cor, porta-lápis verde, grampeador laranja, tesoura e clipes">
+<div class="met-b">
+<div class="steps">
+<div class="st"><h3>Briefing e pesquisa</h3><p>Organização de informações, objetivos e demandas para construção da estrutura da marca.</p></div>
+<div class="st"><h3>Estratégia</h3><p>Definição das prioridades, plano de ação e posicionamento.</p></div>
+<div class="st"><h3>Criação e produção</h3><p>Concepção de conceitos, narrativas, comunicação visual e desdobramentos para o plano físico e digital.</p></div>
+<div class="st"><h3>Gerenciamento</h3><p>Revisões, programações e acompanhamento de todas as etapas, sempre com aprovação humanizada.</p></div>
+</div>
+<a class="pill" href="#produtos">Explore <span aria-hidden="true">&gt;&gt;</span></a>
+</div>
+</div>
+<div class="quote">
+<svg viewBox="0 0 140 44" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M2 42 L138 2"/></svg>
+<blockquote>Toda ação deveria construir algo maior. Menos esforços dispersos, mais coerência entre posicionamento, comunicação e objetivos de negócio.</blockquote>
+<img src="img/w-citacao.jpg" alt="Dois vasos de cerâmica clara, um com um copo-de-leite, ligados por um telefone vermelho de fio espiral">
+</div>
+</section>
+
+<section class="sec wrap" style="padding-top:8px">
+<div class="head"><h2 class="sech">A Calha faz</h2><div class="label">Serviços</div></div>
+<a class="srow" href="#servicos"><h3>Planejamento estratégico</h3><p class="label">Mapear.<br>Organizar.<br>Automatizar.<br>Posicionar.</p><img src="img/p-planejamento.jpg" alt="Mulher de blusa verde sentada a uma mesa clara com um abajur branco"></a>
+<a class="srow" href="#servicos"><h3>Campanhas e lançamentos</h3><p class="label">Estratégia.<br>Antecipação.<br>Desejo.<br>Repercussão.</p><img src="img/w-campanhas.jpg" alt="Antúrio branco em um frasco de vidro, entre formas de papel verde, sobre fundo azul-claro"></a>
+<a class="srow" href="#servicos"><h3>Visual e Media</h3><p class="label">Linguagem.<br>Consistência.<br>Diferenciação.<br>Presença.</p><img src="img/w-visual.jpg" alt="Duas mãos seguram uma câmera fotográfica pela alça, diante de fundo claro"></a>
+</section>
+
+<section class="olive txt wrap"><p>A Calha une inteligência de mercado, expertise de cinco anos no segmento Arq&amp;Decor, direção criativa e comunicação para potencializar campanhas e lançamentos, fortalecer a identidade das marcas, construir relevância e gerar valor percebido para dar direção a cada decisão de comunicação.</p></section>
+
+<section class="sec wrap">
+<div class="head"><h2 class="sech">Você faz com o nosso método</h2><div class="label">Produtos digitais</div></div>
+<div class="pd">
+<figure class="pd-ph"><img src="img/w-produtos.jpg" alt="Três abacaxis sobre uma mesa coberta por toalha azul, em uma sala de paredes claras e piso de madeira"><figcaption><p class="b">Acreditamos que os abacaxis podem ser descascados com mais facilidade!</p></figcaption></figure>
+<div class="pd-b">
+<p class="lede t2">Traduzimos o método <b style="font-weight:500">Calha</b> em três soluções digitais para profissionais e marcas que desejam manter sua autonomia criativa e desejam ferramentas que tornem o caminho prático, versátil e assertivo.</p>
+<div class="cards">
+<a class="card" href="#brand-compass"><div><img src="img/p-brand-compass.png" alt="Livros, um copo d'água e um suéter amarelo sobre uma poltrona de couro"><span>Brand Compass</span></div><p>Manual de planejamento da sua marca &gt;</p></a>
+<a class="card" href="#launch-lab"><div><img src="img/w-launch-lab.jpg" alt="Tapetes vermelhos, um estendido no chão e outro suspenso, diante de uma escada branca"><span>Launch Lab</span></div><p>Guia de lançamento para campanhas e estratégias &gt;</p></a>
+<a class="card" href="#beyond-design"><div><img src="img/w-beyond-design.jpg" alt="Mesa longa posta com toalhas coloridas, cadeiras azuis e tecidos brancos suspensos"><span>Beyond Design</span></div><p>Como a indústria da experiência redefine o valor das marcas. Seu atlas 2027 &gt;</p></a>
+</div>
+<a class="pill" href="#produtos">Ver página de produtos <span aria-hidden="true">&gt;&gt;</span></a>
+</div>
+</div>
+</section>
+<style>@media (max-width:760px){.hero-img{border-left:0;padding-top:0}.hero-img figcaption{max-width:none}.srow p{flex:1 1 140px}.card{flex:1 1 130px;max-width:calc(50% - 12px)}.menu{gap:4px 22px}}</style>
+
+<section class="sec wrap" style="padding-top:8px">
+<div class="head"><h2 class="sech">A agência</h2></div>
+<div class="ag">
+<img src="img/w-socios.jpg" alt="Um homem e uma mulher diante de um espelho de camarim com lâmpadas redondas; ele marca o espelho com um pincel">
+<p>Com a direção criativa e visual por <b>Nathaly Domiciano</b> (<i>Designer</i> de interiores, superfícies e <i>Brand Manager</i>) e <b>Claudio Barboza</b> (Fotógrafo, <i>Ux Researcher</i> e <i>Designer Think</i>) criamos uma conexão que une todos os pilares para a concepção de uma marca sólida e exclusiva, proporcionando experiências únicas e autênticas para o segmento do Design e Decor.</p>
+</div>
+<div class="label est">Estrutura</div>
+<div class="ag2">
+<img src="img/w-estrutura.jpg" alt="Mãos escrevem em um caderno sobre uma mesa clara, com luminária, notebook, grampeador laranja e amostras de cor">
+<p>Concentramos uma estrutura automatizada com diversificados agentes de inteligência artificial para otimizar demandas mecânicas e focar na direção criativa e estratégica em conjunto com cada etapa da sua marca.</p>
+</div>
+<div class="roles">
+<div><h3>Consultor de novos negócios</h3><p>Mapear oportunidades, preparar abordagens, propostas e acompanhar os contatos.</p></div>
+<div><h3>Relações públicas</h3><p>Planejar press kits, eventos e ativações, além de fortalecer o relacionamento institucional.</p></div>
+<div><h3>Especialista em prospecção B2B</h3><p>Pesquisar concorrência e comportamentos, verificar oportunidades e identificar decisores.</p></div>
+</div>
+</section>
+
+<section class="hist wrap">
+<h2 class="big">Quem faz parte da nossa história</h2>
+<img src="img/marcas.png" alt="Logos de Decoralle, Safira, Ladrilar, Ulimax, Passado Composto, Colormix, KZ Home Stock, Maiori Casa, Hariz, Queen Books, SCA, Decortextil, EcoSimple, Made55, Innovarework e Lady Decor">
+</section>
+</div>
+
+<!-- SERVIÇOS -->
+<style>
+.pagehead{padding-block:72px 40px;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:16px 40px}
+.pagehead .lede{flex:0 1 20em}
+.svc{border-top:3px solid var(--ink);padding-block:40px 72px;display:flex;flex-wrap:wrap;gap:40px 64px}
+.svc-a{flex:1 1 380px;min-width:0;display:flex;flex-direction:column;gap:22px;align-items:flex-start}
+.svc-a img{width:100%;max-width:420px;aspect-ratio:4/5;object-fit:cover;margin-top:10px}
+.svc-b{flex:1.3 1 440px;min-width:0}
+.tbl{border-top:2px solid var(--ink);margin-top:14px}
+.tr{display:flex;flex-wrap:wrap;gap:4px 32px;padding-block:16px 18px;border-bottom:1px solid var(--ink)}
+.tr b{flex:1 1 200px;font-weight:500}
+.tr span{flex:1.3 1 240px;font-weight:300}
+.end{margin:22px 0 0;font-weight:300}
+.cta{border-top:3px solid var(--ink);padding-block:56px 96px;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:24px 40px}
+</style>
+<div class="page" id="p-servicos">
+<div class="pagehead wrap"><h1 class="giant">Serviços</h1><p class="lede">A Calha faz por você, com escopo e prazo definidos.</p></div>
+<div class="wrap">
+<article class="svc">
+<div class="svc-a"><div class="label">Mapear. Organizar. Automatizar. Posicionar.</div><h2 class="big">Planejamento estratégico</h2><p class="lede">Planejar é entender onde a marca está, onde deseja chegar e quais caminhos precisa percorrer para alcançar seus objetivos.</p><img src="img/p-planejamento.jpg" alt="Mulher de blusa verde sentada a uma mesa clara com um abajur branco"></div>
+<div class="svc-b"><div class="label">O que está incluso</div>
+<div class="tbl">
+<div class="tr"><b>Análise da empresa e do mercado</b><span>Diagnóstico da empresa e leitura de mercado.</span></div>
+<div class="tr"><b>Arquitetura da marca</b><span>Direcionamento de posicionamento e mensagens.</span></div>
+<div class="tr"><b>Oportunidades comerciais</b><span>Sugestões de ações comerciais e conexões.</span></div>
+<div class="tr"><b>Comunicação e conteúdo</b><span>Pilares de conteúdo e orientação de canais.</span></div>
+<div class="tr"><b>Campanhas e ações especiais</b><span>Ideias de campanhas e ações prioritárias.</span></div>
+<div class="tr"><b>Calendário estratégico</b><span>Calendário e plano de ação para três ou seis meses.</span></div>
+</div>
+<p class="end">Entrega final: caderno estratégico, reunião de apresentação e uma rodada de ajustes.</p></div>
+</article>
+<article class="svc">
+<div class="svc-a"><div class="label">Estratégia. Antecipação. Desejo. Repercussão.</div><h2 class="big">Campanhas e lançamentos</h2><p class="lede">Criar uma campanha é transformar o que a marca tem a oferecer em uma mensagem relevante, capaz de despertar interesse, gerar desejo e criar oportunidades de negócio.</p><img src="img/w-campanhas.jpg" alt="Antúrio branco em um frasco de vidro, entre formas de papel verde, sobre fundo azul-claro"></div>
+<div class="svc-b"><div class="label">O que está incluso</div>
+<div class="tbl">
+<div class="tr"><b>Entendimento e pesquisa</b><span>Diagnóstico e direcionamento da campanha.</span></div>
+<div class="tr"><b>Conceito e narrativa</b><span>Conceito, títulos e textos.</span></div>
+<div class="tr"><b>Apresentação visual</b><span>Painel de referências visuais.</span></div>
+<div class="tr"><b>Materiais de comunicação</b><span>Briefings para catálogos, convites, vídeos e materiais comerciais.</span></div>
+<div class="tr"><b>Experiências e relacionamento</b><span>Proposta de eventos, ativações e aproximação com arquitetos e imprensa.</span></div>
+<div class="tr"><b>Estratégia e organização</b><span>Plano de lançamento, calendário e checklist.</span></div>
+</div>
+<p class="end">Entrega final: caderno conceitual, reunião de apresentação e uma rodada de ajustes.</p></div>
+</article>
+<article class="svc">
+<div class="svc-a"><div class="label">Linguagem. Consistência. Diferenciação. Presença.</div><h2 class="big">Visual e Media</h2><p class="lede">Construir a presença visual e digital de uma marca é traduzir sua identidade em cada ponto de contato.</p><img src="img/w-visual.jpg" alt="Duas mãos seguram uma câmera fotográfica pela alça, diante de fundo claro"></div>
+<div class="svc-b"><div class="label">O que está incluso</div>
+<div class="tbl">
+<div class="tr"><b>Produção e planejamento de conteúdo</b><span>Biblioteca de prompts ajustada à linguagem da marca e calendário de temas.</span></div>
+<div class="tr"><b>Papelaria e materiais</b><span>Papelaria, catálogos, folders e peças institucionais e comerciais.</span></div>
+<div class="tr"><b>Social media</b><span>Programação e gerenciamento, com copy e revisões.</span></div>
+</div></div>
+</article>
+<div class="cta"><p class="lede" style="flex:0 1 22em">Cada serviço começa com uma conversa sobre o momento da marca.</p><a class="pill" href="#contato">Pedir proposta <span aria-hidden="true">&gt;&gt;</span></a></div>
+</div>
+</div>
+
+<!-- PRODUTOS -->
+<style>
+.prod{display:flex;flex-wrap:wrap;gap:20px 40px;align-items:flex-start;justify-content:space-between;padding-block:28px 32px;border-bottom:2px solid var(--ink)}
+.prod .n{flex:0 0 96px;padding-top:8px}
+.prod .t{flex:1 1 360px;min-width:0}
+.prod h2{margin:0;color:var(--head);font-size:clamp(34px,5.2vw,78px);font-weight:800;text-transform:uppercase;line-height:.88;letter-spacing:-.04em}
+.prod p{margin:16px 0 0;max-width:24em;font-weight:300;font-size:clamp(17px,1.5vw,21px)}
+.prod img{flex:none;width:clamp(120px,16vw,230px);aspect-ratio:4/5;object-fit:cover;transition:transform .25s}
+a.prod:hover img{transform:scale(1.03)}
+</style>
+<div class="page" id="p-produtos">
+<div class="pagehead wrap"><h1 class="giant">Produtos</h1><p class="lede">Você faz, com o método da Calha.</p></div>
+<div class="wrap" style="padding-bottom:96px">
+<div style="border-top:3px solid var(--ink)">
+<a class="prod" href="#brand-compass"><div class="n label">Nº 01</div><div class="t"><h2>Brand Compass</h2><p>Manual de planejamento de marca para organizar a comunicação e definir as próximas ações.</p></div><img src="img/w-brand-compass.jpg" alt="Natureza-morta com bule branco, repolho e maçã verde sobre mesa cinza"></a>
+<a class="prod" href="#launch-lab"><div class="n label">Nº 02</div><div class="t"><h2>Launch Lab</h2><p>Guia de lançamento para campanhas e estratégias.</p></div><img src="img/w-launch-lab-livros.jpg" alt="Livros e cadernos em tons de terracota e oliva sobre uma superfície quadriculada"></a>
+<a class="prod" href="#beyond-design"><div class="n label">Nº 03 · Em breve</div><div class="t"><h2>Beyond Design</h2><p>Como a indústria da experiência redefine o valor das marcas.</p></div><img src="img/w-beyond-design.jpg" alt="Mesa longa posta com toalhas coloridas e cadeiras azuis"></a>
+</div>
+</div>
+</div>
+
+<!-- PÁGINAS DE PRODUTO -->
+<style>
+.pp-top{padding-block:28px 0;display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px 32px}
+.pp-hero{display:flex;flex-wrap:wrap;gap:40px 64px;align-items:flex-end;padding-block:40px 56px}
+.pp-hero>div{flex:1.4 1 460px;min-width:0;display:flex;flex-direction:column;gap:32px}
+.pp-hero img{flex:1 1 300px;min-width:0;max-width:520px;width:100%;aspect-ratio:4/5;object-fit:cover}
+.pp-hero .lede{max-width:20em}
+.pp-body{display:flex;flex-wrap:wrap;gap:48px 64px;padding-bottom:72px}
+.pp-body>div{flex:1 1 380px;min-width:0}
+.bul{display:flex;gap:24px;align-items:baseline;padding-block:16px 18px;border-bottom:1px solid var(--ink)}
+.bul .label{flex:0 0 40px;font-variant-numeric:tabular-nums}
+.bul span:last-child{font-size:clamp(19px,1.9vw,26px);font-weight:500;text-transform:uppercase;letter-spacing:-.015em;line-height:1.05}
+.blk{border-top:2px solid var(--ink);padding-block:18px 28px}
+.blk p{margin:12px 0 0;font-weight:300;font-size:clamp(17px,1.5vw,21px);line-height:1.38}
+.buy{border-top:3px solid var(--ink);padding-block:28px 40px;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:20px 40px}
+.price{font-size:clamp(48px,7vw,104px);font-weight:700;line-height:.9;letter-spacing:-.04em;font-variant-numeric:tabular-nums}
+.btn{display:inline-flex;align-items:center;gap:16px;min-height:60px;padding:0 30px;background:var(--ink);color:var(--paper);border:0;font:inherit;font-size:15px;letter-spacing:.14em;text-transform:uppercase;font-weight:500;cursor:pointer}
+.buy .note{flex:1 0 100%;margin:0}
+.next{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:10px 32px;border-top:2px solid var(--ink);padding-block:26px 96px}
+.next b{font-size:clamp(30px,4.4vw,64px);font-weight:800;text-transform:uppercase;letter-spacing:-.04em;line-height:.9}
+</style>
+<div class="page" id="p-brand-compass">
+<div class="wrap">
+<div class="pp-top label"><a href="#produtos">Voltar para produtos</a><span>Produto digital Nº 01 · Manual + análise</span></div>
+<div class="pp-hero"><div><h1 class="giant">Brand<br>Compass</h1><p class="lede">Manual de planejamento de marca para organizar a comunicação e definir as próximas ações.</p></div><img src="img/w-brand-compass.jpg" alt="Natureza-morta vista de cima, com bule branco, repolho, maçã verde, esquadro amarelo e chá derramado sobre mesa cinza"></div>
+<div class="pp-body">
+<div><div class="label">O que contempla</div><div class="tbl">
+<div class="bul"><span class="label">01</span><span>Diagnóstico</span></div>
+<div class="bul"><span class="label">02</span><span>Objetivos</span></div>
+<div class="bul"><span class="label">03</span><span>Posicionamento</span></div>
+<div class="bul"><span class="label">04</span><span>Canais</span></div>
+<div class="bul"><span class="label">05</span><span>Plano de ação</span></div>
+<div class="bul"><span class="label">06</span><span>Indicadores</span></div>
+</div></div>
+<div>
+<div class="blk"><div class="label">Entregáveis</div><p>Manual com exercícios e checklists. Relatório de análise individual por formulário e IA, sem consultoria recorrente.</p></div>
+<div class="blk"><div class="label">Análise personalizada</div><p>Inclui análise personalizada da empresa no momento pós-compra.</p></div>
+<div class="blk"><div class="label">Bônus</div><p>Calendário 2027 de eventos nacionais e internacionais do segmento, com atualização via link do Claude.</p></div>
+</div>
+</div>
+<div class="buy"><div class="price">R$ 497</div><div class="label">Em breve</div></div>
+<a class="next" href="#launch-lab"><span class="label">Próximo produto</span><b>Launch Lab</b></a>
+</div>
+</div>
+
+<div class="page" id="p-launch-lab">
+<div class="wrap">
+<div class="pp-top label"><a href="#produtos">Voltar para produtos</a><span>Produto digital Nº 02 · Guia de campanha</span></div>
+<div class="pp-hero"><div><h1 class="giant">Launch<br>Lab</h1><p class="lede">Guia de lançamento para campanhas e estratégias, com o passo a passo do conceito à execução.</p></div><img src="img/w-launch-lab-livros.jpg" alt="Livros e cadernos em tons de terracota e oliva, abertos e empilhados sobre uma superfície quadriculada"></div>
+<div class="pp-body">
+<div><div class="label">O que contempla</div><div class="tbl">
+<div class="bul"><span class="label">01</span><span>Objetivo</span></div>
+<div class="bul"><span class="label">02</span><span>Narrativa</span></div>
+<div class="bul"><span class="label">03</span><span>Canais</span></div>
+<div class="bul"><span class="label">04</span><span>Cronograma</span></div>
+<div class="bul"><span class="label">05</span><span>Orçamento</span></div>
+<div class="bul"><span class="label">06</span><span>Organização de eventos</span></div>
+</div></div>
+<div>
+<div class="blk"><div class="label">Entregáveis</div><p>Guia de campanha, checklist de lançamento físico e digital, planilha de orçamento e organização de eventos.</p></div>
+<div class="blk"><div class="label">Bônus</div><p>Passo a passo da produção de uma campanha e checklist rápido do que não pode faltar no lançamento digital e físico.</p></div>
+</div>
+</div>
+<div class="buy"><div class="price">R$ 197</div><div class="label">Em breve</div></div>
+<a class="next" href="#beyond-design"><span class="label">Próximo produto</span><b>Beyond Design</b></a>
+</div>
+</div>
+
+<div class="page" id="p-beyond-design">
+<div class="wrap">
+<div class="pp-top label"><a href="#produtos">Voltar para produtos</a><span>Produto digital Nº 03 · Dossiê editorial · Em breve</span></div>
+<div class="pp-hero"><div><h1 class="giant">Beyond<br>Design</h1><p class="lede">Como a indústria da experiência redefine o valor das marcas.</p></div><img src="img/w-beyond-design.jpg" alt="Mesa longa posta com toalhas rosa e verde, cadeiras azuis e tecidos brancos suspensos" style="object-position:50% 78%"></div>
+<div class="pp-body">
+<div><div class="label">Tendências, mercado e comportamento em</div><div class="tbl">
+<div class="bul"><span class="label">01</span><span>Design</span></div>
+<div class="bul"><span class="label">02</span><span>Cultura material</span></div>
+<div class="bul"><span class="label">03</span><span>Gastronomia</span></div>
+<div class="bul"><span class="label">04</span><span>Moda</span></div>
+<div class="bul"><span class="label">05</span><span>Hotelaria</span></div>
+</div></div>
+<div>
+<div class="blk"><div class="label">Entregáveis</div><p>Dossiê editorial com sinais de mercado, referências e aplicações práticas. No segundo semestre, todos os compradores recebem a atualização do novo semestre com condição especial.</p></div>
+<div class="blk"><div class="label">Bônus</div><p>Versão resumida do dossiê e os prompts Culture Radar e Creative Sparring.</p></div>
+</div>
+</div>
+<div class="buy"><div class="price">R$ 297</div><div class="label">Em breve</div></div>
+<a class="next" href="#brand-compass"><span class="label">Próximo produto</span><b>Brand Compass</b></a>
+</div>
+</div>
+
+<!-- AGÊNCIA -->
+<style>
+.pil{display:flex;flex-wrap:wrap;align-items:baseline;gap:8px 32px;padding-block:22px 24px;border-bottom:2px solid var(--ink)}
+.pil h3{flex:1 1 300px;min-width:0;margin:0;font-size:clamp(26px,3.4vw,50px);font-weight:500;text-transform:uppercase;line-height:1;letter-spacing:-.025em}
+.pil p{flex:1.1 1 320px;min-width:0;margin:0;font-weight:300;font-size:clamp(17px,1.5vw,21px);line-height:1.36}
+</style>
+<div class="page" id="p-agencia">
+<div class="pagehead wrap"><h1 class="giant">Agência</h1><p class="lede">Somos a Calha, uma Agência que acredita na comunicação leve, prática e autêntica, convertendo casualidades em histórias que marcam e conectam.</p></div>
+<section class="wrap" style="padding-bottom:88px">
+<div style="border-top:3px solid var(--ink)"></div>
+<div class="ag">
+<img src="img/w-socios-movimento.jpg" alt="Uma mulher de camisa verde parada de perfil e um homem de roupa clara que passa andando, em foto com rastro de movimento">
+<p>Com a direção criativa e visual por <b>Nathaly Domiciano</b> (<i>Designer</i> de interiores, superfícies e <i>Brand Manager</i>) e <b>Claudio Barboza</b> (Fotógrafo, <i>Ux Researcher</i> e <i>Designer Think</i>) criamos uma conexão que une todos os pilares para a concepção de uma marca sólida e exclusiva, proporcionando experiências únicas e autênticas para o segmento do Design e Decor.</p>
+</div>
+<div class="label est">Quatro pilares</div>
+<div class="pil"><h3>Branding</h3><p>Posicionamento, diferenciação e arquitetura da marca.</p></div>
+<div class="pil"><h3>Estratégia</h3><p>Planejamentos, campanhas, lançamentos e ações comerciais.</p></div>
+<div class="pil"><h3>Inteligência de mercado</h3><p>Comportamentos, oportunidades, macrotendências do segmento Arq &amp; Decor e inteligência artificial para negócios.</p></div>
+<div class="pil"><h3>Comunicação</h3><p>Conteúdo, visual, papelaria e social media.</p></div>
+<div class="label est">Estrutura</div>
+<div class="ag2">
+<img src="img/w-estrutura.jpg" alt="Mãos escrevem em um caderno sobre uma mesa clara, com luminária, notebook, grampeador laranja e amostras de cor">
+<p>Concentramos uma estrutura automatizada com diversificados agentes de inteligência artificial para otimizar demandas mecânicas e focar na direção criativa e estratégica em conjunto com cada etapa da sua marca.</p>
+</div>
+<div class="roles">
+<div><h3>Consultor de novos negócios</h3><p>Mapear oportunidades, preparar abordagens, propostas e acompanhar os contatos.</p></div>
+<div><h3>Relações públicas</h3><p>Planejar press kits, eventos e ativações, além de fortalecer o relacionamento institucional.</p></div>
+<div><h3>Especialista em prospecção B2B</h3><p>Pesquisar concorrência e comportamentos, verificar oportunidades e identificar decisores.</p></div>
+</div>
+</section>
+</div>
+
+<!-- CONTATO -->
+<style>
+.ct{display:flex;flex-wrap:wrap;align-items:baseline;gap:8px 32px;padding-block:26px 28px;border-bottom:2px solid var(--ink)}
+.ct .label{flex:0 0 220px}
+.ct-img{width:100%;max-width:680px;margin-top:56px;aspect-ratio:1/1;object-fit:cover;object-position:50% 0}
+.ct b{flex:1 1 320px;min-width:0;font-size:clamp(24px,3.6vw,54px);font-weight:500;letter-spacing:-.025em;line-height:1.05;overflow-wrap:anywhere}
+</style>
+<div class="page" id="p-contato">
+<div class="pagehead wrap"><h1 class="giant">Contato</h1><p class="lede">Conte o momento da sua marca. A conversa começa por aqui.</p></div>
+<div class="wrap" style="padding-bottom:96px">
+<div style="border-top:3px solid var(--ink)">
+<a class="ct" href="mailto:contato@agenciacalha.com"><span class="label">E-mail</span><b>contato@agenciacalha.com</b></a>
+<a class="ct" href="https://wa.me/5511933195664"><span class="label">WhatsApp</span><b>(11) 93319-5664</b></a>
+<a class="ct" href="https://www.instagram.com/calha.agencia/"><span class="label">Instagram</span><b>@calha.agencia</b></a>
+</div>
+<img class="ct-img" src="img/w-contato.jpg" alt="Mesa clara com um notebook, uma câmera fotográfica e um caderno aberto; duas pessoas trabalham ao redor">
+</div>
+</div>
+
+</main>
+
+<!-- CADASTRO, em todas as páginas -->
+<style>
+.forms{display:flex;flex-wrap:wrap;gap:40px 64px;align-items:flex-start;justify-content:space-between;padding-block:64px 72px}
+.f-a{flex:1.6 1 380px;min-width:0;max-width:760px}
+.f-a h2{margin:0;padding-top:14px;border-top:1.5px solid currentColor;font-weight:700}
+.f-a>p{margin:14px 0 0;max-width:20em;font-size:clamp(22px,2.6vw,36px);font-weight:300;line-height:1.1;letter-spacing:-.01em;text-transform:none}
+.f-btns{margin-top:44px;display:flex;flex-wrap:wrap;gap:14px 18px}
+.forms img{flex:0 1 340px;min-width:0;width:340px;aspect-ratio:4/5;object-fit:cover}
+.forms .pill:hover{background:var(--paper);color:var(--block);border-color:var(--paper)}
+</style>
+<section class="olive forms wrap" aria-label="Cadastro">
+<div class="f-a">
+<h2 class="label">Cadastro</h2>
+<p>Cadastre-se para receber atualizações e guias em primeira mão.</p>
+<div class="f-btns"><a class="pill" href="https://wa.me/5511933195664?text=Quero%20receber%20as%20atualiza%C3%A7%C3%B5es%20e%20guias%20da%20Calha.">Quero receber <span aria-hidden="true">&gt;&gt;</span></a><a class="pill" href="mailto:contato@agenciacalha.com">Por e-mail <span aria-hidden="true">&gt;&gt;</span></a></div>
+</div>
+<img src="img/w-forms.jpg" alt="Mulher de roupa branca sentada no chão, segurando uma flor diante de um dos olhos">
+</section>
+
+<style>
+.foot{padding-block:56px 40px;display:flex;flex-direction:column;gap:40px}
+.foot svg{width:100%;max-width:1100px;height:auto}
+.foot .ln{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:12px 40px;border-top:3px solid var(--ink);padding-top:20px;font-size:15px}
+.foot .tag{font-weight:700}
+</style>
+<footer class="foot wrap">
+<a href="#home" aria-label="Calha, página inicial"><svg viewBox="-1.6 -1.6 175.2 33.2" role="img" aria-label="Calha" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M22.2 5.8 A13 13 0 1 0 22.2 24.2"/><path d="M38 30 V13 A13 13 0 0 1 64 13 V30"/><path d="M76 1.5 V28.8 H96"/><path d="M108 1.5 V30 M134 1.5 V30 M108 15.5 H134"/><path d="M146 30 V13 A13 13 0 0 1 172 13 V30"/></svg></a>
+<div class="ln label">
+<a href="mailto:contato@agenciacalha.com">contato@agenciacalha.com</a>
+<a href="https://www.instagram.com/calha.agencia/">@calha.agencia</a>
+<a href="https://wa.me/5511933195664">(11) 93319-5664</a>
+</div>
+<div class="label tag">Branding, estratégia, inteligência de mercado e comunicação.</div>
+</footer>
+
+<script>
+(function(){
+var pages=['home','servicos','produtos','brand-compass','launch-lab','beyond-design','agencia','contato'];
+var sections={metodo:'home'};
+var navOf={'brand-compass':'produtos','launch-lab':'produtos','beyond-design':'produtos'};
+function show(){
+  var h=(location.hash||'#home').slice(1);
+  var page=pages.indexOf(h)>-1?h:(sections[h]||'home');
+  document.body.setAttribute('data-page',page);
+  for(var i=0;i<pages.length;i++){var el=document.getElementById('p-'+pages[i]);if(el)el.classList.toggle('on',pages[i]===page);}
+  var cur=sections[h]?h:(navOf[page]||page);
+  var links=document.querySelectorAll('[data-nav]');
+  for(var j=0;j<links.length;j++){if(links[j].getAttribute('data-nav')===cur)links[j].setAttribute('aria-current','page');else links[j].removeAttribute('aria-current');}
+  if(sections[h]){var s=document.getElementById(h);if(s)s.scrollIntoView();}else{window.scrollTo(0,0);}
+}
+addEventListener('hashchange',show);
+show();
+var btns=document.querySelectorAll('[data-note]');
+for(var k=0;k<btns.length;k++){btns[k].addEventListener('click',function(){var n=document.getElementById(this.getAttribute('data-note'));if(n)n.textContent=this.getAttribute('data-msg');});}
+})();
+</script>
+</body>
+</html>
