@@ -2,30 +2,491 @@
 <html lang="pt-BR">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Calha · Links</title>
 <meta name="description" content="Branding, estratégia, inteligência de mercado e comunicação para a indústria da arquitetura, design e decor.">
 <meta property="og:title" content="Calha · Links">
 <meta property="og:description" content="Branding, estratégia, inteligência de mercado e comunicação para a indústria da arquitetura, design e decor.">
 <meta property="og:type" content="website">
+<meta property="og:url" content="https://agenciacalha.com/links/">
 <meta name="robots" content="noindex">
-<meta name="theme-color" content="#f3eee2">
-<meta http-equiv="refresh" content="0; url=https://muse.ai/s/calha-links-xkxm723a2qxtok/QJde7R7ITWippjXlxr9YkJRZMjfL0-UpcfeBTcsvmMk">
-<script>location.replace("https://muse.ai/s/calha-links-xkxm723a2qxtok/QJde7R7ITWippjXlxr9YkJRZMjfL0-UpcfeBTcsvmMk");</script>
+<meta name="theme-color" content="#a09b7d">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Rubik:wght@300;400&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Rubik:wght@300;400;500&display=swap" rel="stylesheet">
 <style>
-html,body{height:100%;margin:0}
-body{background:#f3eee2;color:#33331c;font-family:'Rubik','Helvetica Neue',Arial,sans-serif;font-weight:300;display:flex;align-items:center;justify-content:center;text-align:center;padding:24px;box-sizing:border-box}
-p{margin:0 0 12px;font-size:18px;line-height:1.4}
-a{color:#33331c;font-weight:400;text-underline-offset:4px}
+:root{
+  --creme:#f3eee2;
+  --creme-62:rgba(243,238,226,.62);
+  --creme-50:rgba(243,238,226,.5);
+  --tinta:#2b2a1c;
+  --oliva:#666139;
+  --papel:#fdfcf8;
+  --col:196px;
+  --vao:32px;
+  --passo:108px;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{background:#202018;-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{margin:0;min-height:100vh;min-height:100svh;color:var(--creme);font-family:'Rubik','Helvetica Neue',Arial,sans-serif;font-weight:300;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}
+body::before{content:"";position:fixed;inset:0;z-index:-1;background:linear-gradient(180deg,#a09b7d 0%,#7b7553 26%,#676745 36.5%,#4c4c32 57%,#3b3a26 72.5%,#2e2d1b 83%,#202018 100%)}
+html.travado,html.travado body{overflow:hidden}
+a{color:inherit}
+button{font:inherit;color:inherit}
+.so-leitor{position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+
+/* topo */
+.topo{display:flex;justify-content:space-between;align-items:flex-start;gap:20px;padding:22px 26px 0}
+.marca{margin:0;line-height:0}
+.marca svg{display:block;width:134px;height:auto}
+.lema{margin:0;max-width:215px;text-align:right;font-size:12.5px;line-height:19px;letter-spacing:.03em;color:var(--creme-62)}
+
+/* trilha de links */
+.abertura{display:flex;flex-direction:column;min-height:calc(100vh - 65px);min-height:calc(100svh - 65px)}
+.trilha{position:relative;display:flex;flex-direction:column;flex:none;height:488px;margin-top:10px;padding:23px 0 33px}
+.trilha::before{content:"";position:absolute;left:50%;top:0;bottom:0;width:1px;margin-left:-.5px;background:linear-gradient(180deg,rgba(243,238,226,0) 0,rgba(243,238,226,.42) 64px,rgba(243,238,226,.42) 100%)}
+.item{position:relative;flex:1 1 0;min-height:64px}
+.no{position:absolute;left:50%;top:50%;width:8px;height:8px;margin:-4px 0 0 -4px;border-radius:50%;background:var(--creme);transition:transform .25s ease,box-shadow .25s ease}
+.no::before{content:"";position:absolute;top:50%;width:13px;height:1px;background:var(--creme-50)}
+.esq .no::before{right:11px}
+.dir .no::before{left:11px}
+.rot{position:absolute;top:50%;transform:translateY(-50%);width:var(--col);min-height:44px;margin:0;padding:8px 0;border:0;background:none;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;text-decoration:none;cursor:pointer;color:var(--creme);font-size:20px;font-weight:400;line-height:1.24;letter-spacing:.018em;transition:opacity .25s ease;-webkit-tap-highlight-color:transparent}
+.esq .rot{right:calc(50% + var(--vao))}
+.dir .rot{left:calc(50% + var(--vao))}
+.rot .lin{display:flex;align-items:center;justify-content:center;gap:8px}
+.rot small{display:block;margin-top:5px;font-size:12px;font-weight:300;letter-spacing:.05em;color:var(--creme-62)}
+.seta{flex:none;width:13px;height:13px;stroke:currentColor;stroke-width:1.1;fill:none;opacity:.9}
+.txt .seta{display:inline-block;vertical-align:.02em;margin-left:8px}
+.gruda{white-space:nowrap}
+.mais{flex:none;position:relative;width:11px;height:11px;margin-left:2px;transition:transform .3s ease;opacity:.8}
+.mais::before,.mais::after{content:"";position:absolute;left:50%;top:50%;background:currentColor}
+.mais::before{width:11px;height:1px;margin:-.5px 0 0 -5.5px}
+.mais::after{width:1px;height:11px;margin:-5.5px 0 0 -.5px}
+[aria-expanded="true"] .mais{transform:rotate(45deg)}
+.item:focus-within .no{transform:scale(1.5);box-shadow:0 0 0 6px rgba(243,238,226,.14)}
+@media (hover:hover){.item:hover .no{transform:scale(1.5);box-shadow:0 0 0 6px rgba(243,238,226,.14)}}
+.rot:focus-visible{outline:1px solid rgba(243,238,226,.85);outline-offset:6px}
+.trilha.aberta{padding-top:9px;padding-bottom:19px}
+.trilha.aberta .item .rot{opacity:.72}
+
+.contatos{position:relative;flex:none;padding:12px 0 36px;text-align:center}
+.contatos[hidden]{display:none}
+.contatos dl{margin:0}
+.contatos dt{margin:0 0 3px;font-size:9.5px;font-weight:400;letter-spacing:.24em;text-transform:uppercase;color:rgba(243,238,226,.5)}
+.contatos dd{margin:0 0 13px;font-size:15.5px;font-weight:400}
+.contatos dd:last-child{margin-bottom:0}
+.contatos a{display:inline-flex;align-items:center;gap:8px;padding:3px 2px;text-decoration:none}
+@media (hover:hover){.contatos a:hover{text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1px}}
+.contatos .seta{width:10px;height:10px}
+
+.regua{position:relative;flex:none;width:min(480px, calc(100% - 60px));height:1px;margin:0 auto;background:linear-gradient(90deg,rgba(243,238,226,0),rgba(243,238,226,.5) 22%,rgba(243,238,226,.5) 78%,rgba(243,238,226,0))}
+.regua .no{top:0}
+
+/* chamada do calendário */
+.chamada{flex:1 0 auto;display:flex;flex-direction:column;align-items:center;padding:35.5px 27px 0;text-align:center}
+.chamada h2{margin:0 0 9px;font-size:20px;font-weight:400;line-height:1.25;letter-spacing:.018em}
+.chamada p{margin:0;max-width:412px;font-size:13.5px;line-height:23px;letter-spacing:.012em;color:var(--creme-62)}
+.desce{margin-top:auto;padding:35px 16px 18px;line-height:0;color:var(--creme)}
+.desce svg{width:20px;height:24px;stroke:currentColor;stroke-width:1.15;fill:none}
+.desce:focus-visible{outline:1px solid rgba(243,238,226,.85);outline-offset:-6px}
+@keyframes pulo{0%,100%{transform:translateY(0)}50%{transform:translateY(5px)}}
+.desce svg{animation:pulo 2.4s ease-in-out infinite}
+
+/* formulário */
+.formulario{width:min(416px, calc(100% - 54px));margin:0 auto;padding-top:62px;scroll-margin-top:0}
+.campo{margin-bottom:22px}
+.campo label{display:block;margin-bottom:5px;font-size:11.5px;font-weight:400;letter-spacing:.06em;color:rgba(243,238,226,.86)}
+.campo input{display:block;width:100%;margin:0;padding:9px 2px 11px;border:0;border-bottom:1px solid var(--creme-50);border-radius:0;background:transparent;color:var(--creme);font:300 15.5px/1.3 'Rubik','Helvetica Neue',Arial,sans-serif;letter-spacing:.01em;outline:0;-webkit-appearance:none;appearance:none;transition:border-color .2s ease,box-shadow .2s ease}
+.campo input::placeholder{color:rgba(243,238,226,.42);opacity:1}
+.campo input:focus{border-bottom-color:var(--creme);box-shadow:0 1px 0 var(--creme)}
+.campo input[aria-invalid="true"]{border-bottom-color:#f0c9a8;box-shadow:0 1px 0 #f0c9a8}
+.erro{display:block;min-height:0;margin-top:6px;font-size:11.5px;font-weight:400;letter-spacing:.02em;color:#f3d3b6}
+.erro:empty{display:none}
+.botao{display:flex;align-items:center;justify-content:center;width:100%;min-height:46px;margin-top:30px;padding:12px 18px;border:0;border-radius:3px;background:#f5f2eb;color:var(--tinta);font:500 14.5px/1.2 'Rubik','Helvetica Neue',Arial,sans-serif;letter-spacing:.045em;text-align:center;text-decoration:none;cursor:pointer;transition:background .2s ease,opacity .2s ease;-webkit-tap-highlight-color:transparent}
+.campo + .botao{margin-top:30px}
+@media (hover:hover){.botao:hover{background:#fff}}
+.botao:focus-visible{outline:1px solid var(--creme);outline-offset:4px}
+.botao[disabled]{opacity:.6;cursor:default}
+.aviso{margin:14px auto 0;max-width:350px;font-size:11.5px;line-height:1.65;letter-spacing:.01em;text-align:center;color:rgba(243,238,226,.55)}
+.aviso a{text-underline-offset:3px}
+.falha{margin:14px 0 0;font-size:12.5px;line-height:1.5;font-weight:400;text-align:center;color:#f3d3b6}
+.falha:empty{display:none}
+.isca{position:absolute;left:-9999px;top:auto;width:1px;height:1px;overflow:hidden}
+.pronto{padding:6px 0 0;text-align:center;outline:0}
+.pronto[hidden]{display:none}
+.pronto h3{margin:0 0 10px;font-size:20px;font-weight:400;line-height:1.25}
+.pronto p{margin:0 auto;max-width:330px;font-size:13.5px;line-height:23px;color:var(--creme-62)}
+.pronto .botao{margin-top:26px}
+
+.rodape{margin:0;padding:50px 20px calc(26px + env(safe-area-inset-bottom, 0px));font-size:9.5px;font-weight:400;letter-spacing:.24em;text-transform:uppercase;text-align:center;color:rgba(243,238,226,.42)}
+
+/* janela do bônus */
+.veu{position:fixed;inset:0;z-index:20;display:flex;align-items:center;justify-content:center;padding:20px;background:rgba(42,42,27,.72);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);overflow:auto;overscroll-behavior:contain}
+.veu[hidden]{display:none}
+.janela{position:relative;width:min(416px,100%);margin:auto;padding:30px 25px 26px;border-radius:14px;background:var(--papel);color:var(--tinta);box-shadow:0 24px 60px rgba(0,0,0,.35);outline:0}
+.janela h2{margin:0;padding-right:36px;font-size:25px;font-weight:400;line-height:1.2;letter-spacing:.005em;color:#33331c}
+.janela .sub{margin:3px 0 0;font-size:12.5px;letter-spacing:.05em;color:rgba(51,51,28,.6)}
+.janela .intro{margin:14px 0 20px;font-size:13.5px;line-height:1.5;color:rgba(51,51,28,.82)}
+.janela .campo label{color:rgba(51,51,28,.8)}
+.janela .campo input{color:#33331c;border-bottom-color:rgba(51,51,28,.3)}
+.janela .campo input::placeholder{color:rgba(51,51,28,.38)}
+.janela .campo input:focus{border-bottom-color:var(--oliva);box-shadow:0 1px 0 var(--oliva)}
+.janela .campo input[aria-invalid="true"]{border-bottom-color:#a5512b;box-shadow:0 1px 0 #a5512b}
+.janela .erro,.janela .falha{color:#a5512b}
+.janela .botao{background:var(--oliva);color:#f6f3ea}
+@media (hover:hover){.janela .botao:hover{background:#57532f}}
+.janela .botao:focus-visible{outline-color:var(--oliva)}
+.janela .aviso{color:rgba(51,51,28,.6)}
+.fechar{position:absolute;top:14px;right:12px;display:flex;align-items:center;justify-content:center;width:40px;height:40px;padding:0;border:0;border-radius:50%;background:none;cursor:pointer;color:inherit;-webkit-tap-highlight-color:transparent}
+.fechar svg{width:11px;height:11px;stroke:currentColor;stroke-width:1.2;fill:none}
+.janela .fechar{color:rgba(51,51,28,.7)}
+.fechar:hover{background:rgba(51,51,28,.07)}
+.fechar:focus-visible{outline:1px solid currentColor;outline-offset:2px}
+
+/* visor de páginas */
+.visor{position:fixed;inset:0;z-index:30;display:flex;flex-direction:column;background:linear-gradient(180deg,#3a3927 0%,#323021 45%,#262719 100%);color:var(--creme);outline:0}
+.visor[hidden]{display:none}
+.visor-barra{flex:none;display:flex;align-items:center;gap:14px;min-height:63px;padding:8px 17px 8px 17px;padding-top:calc(8px + env(safe-area-inset-top, 0px));border-bottom:1px solid rgba(243,238,226,.16)}
+.visor-barra h2{flex:1 1 auto;min-width:0;margin:0;font-size:15px;font-weight:400;letter-spacing:.02em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.visor-barra .pdf{flex:none;padding:10px 4px;font-size:12.5px;letter-spacing:.03em;text-decoration:none;color:rgba(243,238,226,.75)}
+.visor-barra .pdf:hover{color:var(--creme);text-decoration:underline;text-underline-offset:4px}
+.visor-barra .pdf[hidden]{display:none}
+.visor .fechar{position:static;flex:none;border:1px solid rgba(243,238,226,.55)}
+.visor .fechar:hover{background:rgba(243,238,226,.1)}
+.visor-pags{flex:1 1 auto;overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;padding:17px 16px calc(40px + env(safe-area-inset-bottom, 0px))}
+.visor-pags img{display:block;width:100%;height:auto;max-width:928px;margin:0 auto 14px;border-radius:4px;background:rgba(243,238,226,.08);box-shadow:0 6px 24px rgba(0,0,0,.28)}
+.visor-pags.em-pe img{max-width:460px}
+.visor-pags img:last-child{margin-bottom:0}
+
+/* celular */
+@media (max-width:640px){
+  :root{--passo:102px;--col:calc(50vw - 48px);--vao:21px}
+  .topo{padding:25px 27px 0}
+  .marca svg{width:137px}
+  .lema{max-width:140px;font-size:11.5px;line-height:17.4px;margin-top:0}
+  .abertura{min-height:calc(100vh - 79px);min-height:calc(100svh - 79px)}
+  .trilha{height:455px;margin-top:4px;padding:23px 0 24px}
+  .trilha.aberta{padding-top:6px;padding-bottom:10px}
+  .contatos{padding:8px 0 24px}
+  .rot{font-size:19px}
+  .chamada{padding-top:36px}
+  .chamada h2{font-size:20.5px;margin-bottom:11px}
+  .chamada p{max-width:336px}
+  .campo input{font-size:16px}
+  .formulario{padding-top:56px}
+  .visor-pags{padding:12px 10px calc(32px + env(safe-area-inset-bottom, 0px))}
+  .visor-pags img{margin-bottom:10px}
+}
+@media (max-width:340px){
+  :root{--col:calc(50vw - 36px);--vao:20px}
+  .topo{padding-left:18px;padding-right:18px}
+  .rot{font-size:17px}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+@media (prefers-reduced-motion:no-preference){
+  html{scroll-behavior:smooth}
+}
 </style>
 </head>
 <body>
+
+<header class="topo">
+<h1 class="marca"><svg role="img" aria-label="Calha Agência" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 488.23823 124.50618"><defs><clipPath id="lg-0"><path lg-rule="nonzero" d="M 0.585938 0 L 486.894531 0 L 486.894531 124.015625 L 0.585938 124.015625 Z M 0.585938 0 "/></clipPath><clipPath id="lg-1"><path lg-rule="nonzero" d="M 407 1 L 486.894531 1 L 486.894531 87 L 407 87 Z M 407 1 "/></clipPath><clipPath id="lg-2"><path lg-rule="nonzero" d="M 0.585938 0 L 76 0 L 76 89 L 0.585938 89 Z M 0.585938 0 "/></clipPath><clipPath id="lg-3"><path lg-rule="nonzero" d="M 0.585938 108 L 16 108 L 16 124 L 0.585938 124 Z M 0.585938 108 "/></clipPath><clipPath id="lg-4"><path lg-rule="nonzero" d="M 68 107 L 83 107 L 83 124.015625 L 68 124.015625 Z M 68 107 "/></clipPath></defs><g lg-path="url(#lg-0)"></g><path fill-rule="nonzero" fill="currentColor" fill-opacity="1" d="M 186.355469 44.351562 L 186.355469 86.46875 L 181.117188 86.46875 L 181.117188 44.351562 C 181.117188 32.148438 178.085938 22.890625 172.039062 16.589844 C 165.972656 10.289062 157.488281 7.148438 146.566406 7.148438 C 135.648438 7.148438 127.164062 10.289062 121.117188 16.589844 C 115.050781 22.890625 112.035156 32.148438 112.035156 44.351562 L 112.035156 86.46875 L 106.800781 86.46875 L 106.800781 44.351562 C 106.800781 30.578125 110.355469 20.054688 117.46875 12.816406 C 124.597656 5.558594 134.273438 1.914062 146.566406 1.914062 C 158.859375 1.914062 168.664062 5.558594 175.738281 12.816406 C 182.816406 20.054688 186.355469 30.578125 186.355469 44.351562 Z M 186.355469 44.351562 "/><g lg-path="url(#lg-1)"><path fill-rule="nonzero" fill="currentColor" fill-opacity="1" d="M 486.894531 44.351562 L 486.894531 86.46875 L 481.660156 86.46875 L 481.660156 44.351562 C 481.660156 32.148438 478.625 22.890625 472.578125 16.589844 C 466.515625 10.289062 458.03125 7.148438 447.109375 7.148438 C 436.1875 7.148438 427.703125 10.289062 421.65625 16.589844 C 415.589844 22.890625 412.574219 32.148438 412.574219 44.351562 L 412.574219 86.46875 L 407.339844 86.46875 L 407.339844 44.351562 C 407.339844 30.578125 410.898438 20.054688 418.007812 12.816406 C 425.140625 5.558594 434.816406 1.914062 447.109375 1.914062 C 459.402344 1.914062 469.203125 5.558594 476.28125 12.816406 C 483.355469 20.054688 486.894531 30.578125 486.894531 44.351562 Z M 486.894531 44.351562 "/></g><g lg-path="url(#lg-2)"><path fill-rule="nonzero" fill="currentColor" fill-opacity="1" d="M 44.773438 88.363281 C 20.351562 88.363281 0.585938 68.597656 0.585938 44.191406 C 0.585938 19.785156 20.351562 0 44.773438 0 C 56.925781 0 67.882812 4.875 75.859375 12.746094 L 72.519531 16.082031 C 65.371094 9.0625 55.605469 4.765625 44.773438 4.765625 C 22.96875 4.765625 5.351562 22.382812 5.351562 44.191406 C 5.351562 65.996094 22.96875 83.613281 44.773438 83.613281 C 55.605469 83.613281 65.371094 79.320312 72.519531 72.296875 L 75.859375 75.636719 C 67.882812 83.488281 56.925781 88.378906 44.773438 88.378906 Z M 44.773438 88.363281 "/></g><path fill-rule="nonzero" fill="currentColor" fill-opacity="1" d="M 217.292969 1.914062 L 222.058594 1.914062 L 222.058594 81.703125 L 276.847656 81.703125 L 276.847656 86.46875 L 217.292969 86.46875 Z M 217.292969 1.914062 "/><path fill-rule="nonzero" fill="currentColor" fill-opacity="1" d="M 371.636719 46.574219 L 312.570312 46.574219 L 312.570312 86.46875 L 307.804688 86.46875 L 307.804688 1.914062 L 312.570312 1.914062 L 312.570312 41.808594 L 371.636719 41.808594 L 371.636719 1.914062 L 376.402344 1.914062 L 376.402344 86.46875 L 371.636719 86.46875 Z M 371.636719 46.574219 "/><g lg-path="url(#lg-3)"><path fill-rule="nonzero" fill="currentColor" fill-opacity="1" d="M 15.117188 123.652344 L 14.160156 123.652344 L 12.082031 118.90625 L 3.582031 118.90625 L 1.542969 123.652344 L 0.585938 123.652344 L 7.28125 108.199219 L 8.417969 108.199219 Z M 3.980469 118.039062 L 11.722656 118.039062 L 7.839844 109.121094 L 3.960938 118.039062 Z M 3.980469 118.039062 "/></g><path fill-rule="nonzero" fill="currentColor" fill-opacity="1" d="M 31.144531 115.691406 L 31.144531 123.652344 L 30.28125 123.652344 L 30.28125 122.300781 C 28.90625 123.363281 27.191406 123.996094 25.316406 123.996094 C 20.855469 123.996094 17.246094 120.386719 17.246094 115.925781 C 17.246094 111.46875 20.855469 107.859375 25.316406 107.859375 C 27.410156 107.859375 29.304688 108.632812 30.730469 109.953125 L 30.136719 110.582031 C 28.855469 109.429688 27.175781 108.742188 25.296875 108.742188 C 21.308594 108.742188 18.09375 111.957031 18.09375 115.945312 C 18.09375 119.933594 21.328125 123.148438 25.296875 123.148438 C 27.210938 123.148438 28.960938 122.40625 30.261719 121.199219 L 30.261719 116.578125 L 23.582031 116.578125 L 23.582031 115.710938 L 31.128906 115.710938 Z M 31.144531 115.691406 "/><path fill-rule="nonzero" fill="currentColor" fill-opacity="1" d="M 46.707031 108.199219 L 46.707031 109.066406 L 36.90625 109.066406 L 36.90625 115.492188 L 46.039062 115.492188 L 46.039062 116.359375 L 36.90625 116.359375 L 36.90625 122.785156 L 46.707031 122.785156 L 46.707031 123.652344 L 36.039062 123.652344 L 36.039062 108.199219 Z M 38.691406 106.214844 L 41.363281 104.195312 L 44.035156 106.214844 L 43.492188 106.882812 L 41.363281 105.277344 L 39.234375 106.882812 Z M 38.691406 106.214844 "/><path fill-rule="nonzero" fill="currentColor" fill-opacity="1" d="M 52.285156 109.644531 L 52.285156 123.671875 L 51.417969 123.671875 L 51.417969 108.21875 L 52.285156 108.21875 L 63.078125 122.246094 L 63.078125 108.21875 L 63.945312 108.21875 L 63.945312 123.671875 L 63.078125 123.671875 Z M 52.285156 109.644531 "/><g lg-path="url(#lg-4)"><path fill-rule="nonzero" fill="currentColor" fill-opacity="1" d="M 76.582031 124.015625 C 72.125 124.015625 68.511719 120.402344 68.511719 115.945312 C 68.511719 111.488281 72.125 107.875 76.582031 107.875 C 78.800781 107.875 80.804688 108.761719 82.269531 110.203125 L 81.65625 110.820312 C 80.355469 109.535156 78.566406 108.742188 76.582031 108.742188 C 72.59375 108.742188 69.378906 111.957031 69.378906 115.945312 C 69.378906 119.933594 72.609375 123.148438 76.582031 123.148438 C 78.566406 123.148438 80.355469 122.371094 81.65625 121.070312 L 82.269531 121.6875 C 80.804688 123.128906 78.800781 124.015625 76.582031 124.015625 Z M 76.582031 124.015625 "/></g><path fill-rule="nonzero" fill="currentColor" fill-opacity="1" d="M 86.527344 108.199219 L 87.394531 108.199219 L 87.394531 123.652344 L 86.527344 123.652344 Z M 86.527344 108.199219 "/><path fill-rule="nonzero" fill="currentColor" fill-opacity="1" d="M 105.679688 123.652344 L 104.722656 123.652344 L 102.648438 118.90625 L 94.144531 118.90625 L 92.105469 123.652344 L 91.148438 123.652344 L 97.847656 108.199219 L 98.984375 108.199219 Z M 94.542969 118.039062 L 102.289062 118.039062 L 98.40625 109.121094 L 94.527344 118.039062 Z M 94.542969 118.039062 "/></svg></h1>
+<p class="lema">Branding, estratégia, inteligência de mercado e comunicação.</p>
+</header>
+
 <main>
-<p>Abrindo os links da Calha.</p>
-<p><a href="https://muse.ai/s/calha-links-xkxm723a2qxtok/QJde7R7ITWippjXlxr9YkJRZMjfL0-UpcfeBTcsvmMk">Se a página não abrir, toque aqui.</a></p>
+<section class="abertura">
+<nav class="trilha" id="trilha" aria-label="Links da Calha">
+  <div class="item esq">
+    <a class="rot" href="https://agenciacalha.com/" target="_blank" rel="noopener" data-visor="conheca"><span class="lin"><span class="txt">Conheça a&nbsp;Calha</span><svg class="seta" viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2.5 9.5l7-7M4 2.5h5.5V8"/></svg></span></a>
+    <i class="no" aria-hidden="true"></i>
+  </div>
+  <div class="item dir">
+    <i class="no" aria-hidden="true"></i>
+    <a class="rot" href="#bonus" data-janela="bonus"><span class="txt">Brand <span class="gruda">Compass<svg class="seta" viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2.5 9.5l7-7M4 2.5h5.5V8"/></svg></span></span><small>(bônus)</small></a>
+  </div>
+  <div class="item esq" id="item-contatos">
+    <button class="rot" type="button" id="b-contatos" aria-expanded="false" aria-controls="contatos"><span class="lin"><span class="txt">Contatos</span><span class="mais" aria-hidden="true"></span></span></button>
+    <i class="no" aria-hidden="true"></i>
+  </div>
+  <div class="contatos" id="contatos" hidden>
+    <dl>
+      <dt>Telefone</dt>
+      <dd><a href="tel:+5511933195664">(11) 93319-5664<svg class="seta" viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2.5 9.5l7-7M4 2.5h5.5V8"/></svg></a></dd>
+      <dt>E-mail</dt>
+      <dd><a href="mailto:contato@agenciacalha.com">contato@agenciacalha.com<svg class="seta" viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2.5 9.5l7-7M4 2.5h5.5V8"/></svg></a></dd>
+    </dl>
+  </div>
+  <div class="item dir">
+    <i class="no" aria-hidden="true"></i>
+    <a class="rot" href="https://agenciacalha.com/" target="_blank" rel="noopener"><span class="txt"><span class="gruda">Site<svg class="seta" viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2.5 9.5l7-7M4 2.5h5.5V8"/></svg></span></span></a>
+  </div>
+</nav>
+<div class="regua" aria-hidden="true"><i class="no"></i></div>
+<div class="chamada">
+  <h2 id="t-calendario">Receba o Design Calendar 2027</h2>
+  <p>O ano da arquitetura e do design em um só lugar: feiras, mostras e os encontros que movem o mercado, para você planejar 2027 com antecedência, e não descobrir depois que já passou.</p>
+  <a class="desce" href="#calendario" aria-label="Ir para o formulário do calendário"><svg viewBox="0 0 18 22" aria-hidden="true"><path d="M3 2l6 5 6-5" opacity=".45"/><path d="M3 8l6 5 6-5" opacity=".75"/><path d="M3 14l6 5 6-5"/></svg></a>
+</div>
+</section>
+
+<section class="formulario" id="calendario" aria-labelledby="t-calendario">
+<form id="f-calendario" action="https://docs.google.com/forms/d/e/1FAIpQLSePRTLuGvxSZ0TGCehsj0zMpGYB__pzKfJGNIyCu6WJmqBOkw/formResponse" method="post" target="_blank" novalidate data-origem="Links · Design Calendar 2027">
+  <div class="campo">
+    <label for="c-nome">Nome</label>
+    <input id="c-nome" name="entry.512445237" data-campo="nome" type="text" placeholder="Seu nome" autocomplete="name" maxlength="120" required aria-describedby="c-nome-e">
+    <span class="erro" id="c-nome-e" role="alert"></span>
+  </div>
+  <div class="campo">
+    <label for="c-email">E-mail</label>
+    <input id="c-email" name="entry.2079586785" data-campo="email" type="email" placeholder="voce@exemplo.com" autocomplete="email" inputmode="email" autocapitalize="none" spellcheck="false" maxlength="160" required aria-describedby="c-email-e">
+    <span class="erro" id="c-email-e" role="alert"></span>
+  </div>
+  <div class="campo">
+    <label for="c-whats">WhatsApp</label>
+    <input id="c-whats" name="entry.1051459600" data-campo="whatsapp" type="tel" placeholder="(11) 90000-0000" autocomplete="tel" inputmode="tel" maxlength="40">
+  </div>
+  <div class="campo">
+    <label for="c-rede">Rede social ou site</label>
+    <input id="c-rede" name="entry.2103744439" data-campo="rede" type="text" placeholder="@seuinstagram ou seusite.com.br" autocomplete="off" autocapitalize="none" spellcheck="false" maxlength="200">
+  </div>
+  <input type="hidden" name="entry.1370960884" data-campo="origem" value="Links · Design Calendar 2027">
+  <div class="isca" aria-hidden="true"><label for="c-empresa">Deixe este campo em branco</label><input id="c-empresa" name="empresa" type="text" tabindex="-1" autocomplete="off"></div>
+  <button class="botao" type="submit" data-rotulo="Receber meu calendário">Receber meu calendário</button>
+  <p class="falha" role="alert"></p>
+  <p class="aviso">Seus dados ficam com a Agência Calha e servem para enviar o calendário e novidades da agência. Para sair da lista, escreva para <a href="mailto:contato@agenciacalha.com">contato@agenciacalha.com</a>.</p>
+</form>
+<div class="pronto" id="ok-calendario" hidden tabindex="-1">
+  <h3>Pronto. O calendário é seu.</h3>
+  <p>Ele abre em uma nova aba. O link é sempre o mesmo, vale salvar.</p>
+  <a class="botao" id="abrir-calendario" href="#calendario" target="_blank" rel="noopener">Abrir o Design Calendar 2027</a>
+</div>
+</section>
 </main>
+
+<p class="rodape">© Agência Calha • Todos os direitos reservados</p>
+
+<div class="veu" id="janela-bonus" hidden>
+<div class="janela" role="dialog" aria-modal="true" aria-labelledby="t-bonus" tabindex="-1">
+  <button class="fechar" type="button" data-fechar aria-label="Fechar"><svg viewBox="0 0 13 13" aria-hidden="true"><path d="M1 1l11 11M12 1L1 12"/></svg></button>
+  <h2 id="t-bonus">Brand Compass</h2>
+  <p class="sub">(bônus)</p>
+  <p class="intro">Preencha seus dados para acessar o bônus.</p>
+  <form id="f-bonus" action="https://docs.google.com/forms/d/e/1FAIpQLSePRTLuGvxSZ0TGCehsj0zMpGYB__pzKfJGNIyCu6WJmqBOkw/formResponse" method="post" target="_blank" novalidate data-origem="Links · Bônus Brand Compass">
+    <div class="campo">
+      <label for="b-nome">Nome</label>
+      <input id="b-nome" name="entry.512445237" data-campo="nome" type="text" placeholder="Seu nome" autocomplete="name" maxlength="120" required aria-describedby="b-nome-e">
+      <span class="erro" id="b-nome-e" role="alert"></span>
+    </div>
+    <div class="campo">
+      <label for="b-email">E-mail</label>
+      <input id="b-email" name="entry.2079586785" data-campo="email" type="email" placeholder="voce@exemplo.com" autocomplete="email" inputmode="email" autocapitalize="none" spellcheck="false" maxlength="160" required aria-describedby="b-email-e">
+      <span class="erro" id="b-email-e" role="alert"></span>
+    </div>
+    <div class="campo">
+      <label for="b-whats">WhatsApp</label>
+      <input id="b-whats" name="entry.1051459600" data-campo="whatsapp" type="tel" placeholder="(11) 90000-0000" autocomplete="tel" inputmode="tel" maxlength="40">
+    </div>
+    <div class="campo">
+      <label for="b-rede">Rede social ou site</label>
+      <input id="b-rede" name="entry.2103744439" data-campo="rede" type="text" placeholder="@seuinstagram ou seusite.com.br" autocomplete="off" autocapitalize="none" spellcheck="false" maxlength="200">
+    </div>
+    <input type="hidden" name="entry.1370960884" data-campo="origem" value="Links · Bônus Brand Compass">
+    <div class="isca" aria-hidden="true"><label for="b-empresa">Deixe este campo em branco</label><input id="b-empresa" name="empresa" type="text" tabindex="-1" autocomplete="off"></div>
+    <button class="botao" type="submit" data-rotulo="Acessar o bônus">Acessar o bônus</button>
+    <p class="falha" role="alert"></p>
+    <p class="aviso">Seus dados ficam com a Agência Calha e servem para liberar o bônus e enviar novidades da agência. Para sair da lista, escreva para <a href="mailto:contato@agenciacalha.com">contato@agenciacalha.com</a>.</p>
+  </form>
+</div>
+</div>
+
+<div class="visor" id="visor" role="dialog" aria-modal="true" aria-labelledby="visor-t" tabindex="-1" hidden>
+  <div class="visor-barra">
+    <h2 id="visor-t"></h2>
+    <a class="pdf" id="visor-pdf" href="#" download>Baixar PDF</a>
+    <button class="fechar" type="button" data-fechar aria-label="Fechar"><svg viewBox="0 0 13 13" aria-hidden="true"><path d="M1 1l11 11M12 1L1 12"/></svg></button>
+  </div>
+  <div class="visor-pags" id="visor-pags"></div>
+</div>
+
+<script>
+(function () {
+  'use strict';
+
+  var FORM = 'https://docs.google.com/forms/d/e/1FAIpQLSePRTLuGvxSZ0TGCehsj0zMpGYB__pzKfJGNIyCu6WJmqBOkw/formResponse';
+  var CALENDARIO = 'https://muse.ai/s/design-calendar-calha-2027-yxo722xnxbxvbk0/liKvNjdKykjVRy0DbvXkjAl8nb4owXvV3NpM7l1LruY';
+  var VISORES = {"conheca": {"titulo": "Conheça a Calha", "pasta": "apresentacao/", "pdf": "", "paginas": 0, "w": 1600, "h": 900}, "bonus": {"titulo": "Brand Compass · bônus", "pasta": "bonus/", "pdf": "brand-compass-bonus-universo-criativo.pdf", "paginas": 7, "w": 1080, "h": 1920}};
+
+  var doc = document;
+  var raiz = doc.documentElement;
+  function $(id) { return doc.getElementById(id); }
+
+  /* ---------- Contatos ---------- */
+  var bContatos = $('b-contatos'), contatos = $('contatos'), trilha = $('trilha');
+  bContatos.addEventListener('click', function () {
+    var abre = bContatos.getAttribute('aria-expanded') !== 'true';
+    bContatos.setAttribute('aria-expanded', abre ? 'true' : 'false');
+    contatos.hidden = !abre;
+    trilha.classList.toggle('aberta', abre);
+    $('item-contatos').classList.toggle('atual', abre);
+  });
+
+  /* ---------- Camadas (janela do bônus e visor) ---------- */
+  var camada = null; // { el, caixa, volta }
+  function focaveis(el) {
+    return Array.prototype.slice.call(el.querySelectorAll('a[href], button:not([disabled]), input:not([type="hidden"]):not([tabindex="-1"]), [tabindex="0"]'))
+      .filter(function (n) { return n.offsetParent !== null; });
+  }
+  function abrir(el, caixa, foco) {
+    var tinha = !!camada, volta = tinha ? camada.volta : doc.activeElement;
+    if (tinha) camada.el.hidden = true; // troca de camada: aproveita a mesma entrada do histórico
+    camada = { el: el, caixa: caixa, volta: volta };
+    el.hidden = false;
+    raiz.classList.add('travado');
+    if (!tinha) { try { history.pushState({ camada: el.id }, ''); } catch (e) {} }
+    (foco || caixa).focus({ preventScroll: true });
+  }
+  function fecharJa() {
+    if (!camada) return;
+    var c = camada; camada = null;
+    c.el.hidden = true;
+    raiz.classList.remove('travado');
+    if (c.volta && c.volta.focus) { try { c.volta.focus({ preventScroll: true }); } catch (e) {} }
+  }
+  function fechar() {
+    if (!camada) return;
+    if (history.state && history.state.camada) { history.back(); } else { fecharJa(); }
+  }
+  window.addEventListener('popstate', function () { fecharJa(); });
+  doc.addEventListener('keydown', function (ev) {
+    if (!camada) return;
+    if (ev.key === 'Escape') { ev.preventDefault(); fechar(); return; }
+    if (ev.key !== 'Tab') return;
+    var f = focaveis(camada.caixa);
+    if (!f.length) { ev.preventDefault(); return; }
+    var pri = f[0], ult = f[f.length - 1];
+    if (ev.shiftKey && (doc.activeElement === pri || doc.activeElement === camada.caixa)) { ev.preventDefault(); ult.focus(); }
+    else if (!ev.shiftKey && doc.activeElement === ult) { ev.preventDefault(); pri.focus(); }
+  });
+  Array.prototype.forEach.call(doc.querySelectorAll('[data-fechar]'), function (b) { b.addEventListener('click', fechar); });
+
+  /* ---------- Visor de páginas ---------- */
+  var visor = $('visor'), visorPags = $('visor-pags'), visorT = $('visor-t'), visorPdf = $('visor-pdf'), visorAtual = '';
+  function abrirVisor(chave) {
+    var v = VISORES[chave];
+    if (!v || !v.paginas) return false;
+    if (visorAtual !== chave) {
+      visorT.textContent = v.titulo;
+      visorPags.textContent = '';
+      visorPags.className = 'visor-pags' + (v.h > v.w ? ' em-pe' : '');
+      for (var i = 1; i <= v.paginas; i++) {
+        var im = doc.createElement('img');
+        im.src = v.pasta + 'p-' + (v.paginas > 9 && i < 10 ? '0' : '') + i + '.jpg';
+        im.width = v.w; im.height = v.h;
+        im.alt = v.titulo + ', página ' + i + ' de ' + v.paginas;
+        im.decoding = 'async';
+        if (i > 2) im.loading = 'lazy';
+        visorPags.appendChild(im);
+      }
+      if (v.pdf) { visorPdf.hidden = false; visorPdf.href = v.pasta + v.pdf; visorPdf.setAttribute('download', v.pdf); }
+      else { visorPdf.hidden = true; }
+      visorAtual = chave;
+    }
+    visorPags.scrollTop = 0;
+    abrir(visor, visor, visor.querySelector('.fechar'));
+    visorPags.scrollTop = 0;
+    return true;
+  }
+  Array.prototype.forEach.call(doc.querySelectorAll('[data-visor]'), function (a) {
+    a.addEventListener('click', function (ev) {
+      if (abrirVisor(a.getAttribute('data-visor'))) ev.preventDefault();
+    });
+  });
+
+  /* ---------- Janela do bônus ---------- */
+  var janelaBonus = $('janela-bonus'), fBonus = $('f-bonus'), liberado = {};
+  janelaBonus.addEventListener('mousedown', function (ev) { if (ev.target === janelaBonus) fechar(); });
+  Array.prototype.forEach.call(doc.querySelectorAll('[data-janela="bonus"]'), function (a) {
+    a.addEventListener('click', function (ev) {
+      ev.preventDefault();
+      if (liberado.bonus) { abrirVisor('bonus'); return; }
+      preencher(fBonus);
+      abrir(janelaBonus, janelaBonus.querySelector('.janela'), fBonus.querySelector('input'));
+    });
+  });
+
+  /* ---------- Envio dos formulários ---------- */
+  var contato = null; // o que a pessoa já informou nesta visita
+  function campo(f, nome) { return f.querySelector('[data-campo="' + nome + '"]'); }
+  function preencher(f) {
+    if (!contato) return;
+    ['nome', 'email', 'whatsapp', 'rede'].forEach(function (k) {
+      var c = campo(f, k); if (c && !c.value) c.value = contato[k] || '';
+    });
+  }
+  function marcar(c, msg) {
+    var e = c.getAttribute('aria-describedby') ? $(c.getAttribute('aria-describedby')) : null;
+    if (msg) { c.setAttribute('aria-invalid', 'true'); } else { c.removeAttribute('aria-invalid'); }
+    if (e) e.textContent = msg || '';
+    return !msg;
+  }
+  function validar(f) {
+    var n = campo(f, 'nome'), m = campo(f, 'email');
+    var okN = marcar(n, n.value.trim().length >= 2 ? '' : 'Escreva seu nome.');
+    var okM = marcar(m, /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(m.value.trim()) ? '' : 'Escreva um e-mail válido.');
+    if (!okN) { n.focus(); } else if (!okM) { m.focus(); }
+    return okN && okM;
+  }
+  function enviar(f) {
+    var dados = {};
+    ['nome', 'email', 'whatsapp', 'rede'].forEach(function (k) { dados[k] = campo(f, k).value.trim(); });
+    var corpo = new URLSearchParams();
+    ['nome', 'email', 'whatsapp', 'rede'].forEach(function (k) { corpo.set(campo(f, k).name, dados[k]); });
+    corpo.set(campo(f, 'origem').name, f.getAttribute('data-origem'));
+    var ctrl = ('AbortController' in window) ? new AbortController() : null;
+    var relogio = setTimeout(function () { if (ctrl) ctrl.abort(); }, 15000);
+    return fetch(FORM, { method: 'POST', mode: 'no-cors', body: corpo, signal: ctrl ? ctrl.signal : undefined })
+      .then(function () { clearTimeout(relogio); contato = dados; return dados; }, function (e) { clearTimeout(relogio); throw e; });
+  }
+  function ligar(f, aoEnviar) {
+    var botao = f.querySelector('button[type="submit"]'), falha = f.querySelector('.falha');
+    Array.prototype.forEach.call(f.querySelectorAll('input[aria-describedby]'), function (c) {
+      c.addEventListener('input', function () { if (c.getAttribute('aria-invalid')) marcar(c, ''); });
+    });
+    f.addEventListener('submit', function (ev) {
+      if (!window.fetch || !window.URLSearchParams) return; // navegador antigo: segue o envio comum
+      ev.preventDefault();
+      falha.textContent = '';
+      if (!validar(f)) return;
+      if (f.querySelector('.isca input').value) { aoEnviar({}); return; }
+      botao.disabled = true; botao.textContent = 'Enviando…';
+      enviar(f).then(function (dados) {
+        botao.disabled = false; botao.textContent = botao.getAttribute('data-rotulo');
+        aoEnviar(dados);
+      }, function () {
+        botao.disabled = false; botao.textContent = botao.getAttribute('data-rotulo');
+        falha.textContent = 'Não foi possível enviar agora. Confira a conexão e tente de novo.';
+      });
+    });
+  }
+
+  var fCal = $('f-calendario'), okCal = $('ok-calendario');
+  $('abrir-calendario').href = CALENDARIO;
+  ligar(fCal, function () {
+    fCal.hidden = true;
+    okCal.hidden = false;
+    okCal.focus({ preventScroll: true });
+    okCal.scrollIntoView({ block: 'center' });
+  });
+  ligar(fBonus, function () {
+    liberado.bonus = true;
+    if (!abrirVisor('bonus')) { fechar(); window.open(VISORES.bonus.pasta + VISORES.bonus.pdf, '_blank', 'noopener'); }
+  });
+})();
+</script>
 </body>
 </html>
