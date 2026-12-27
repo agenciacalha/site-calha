@@ -325,9 +325,10 @@ a.prod:hover img{transform:scale(1.03)}
 .price{font-size:clamp(48px,7vw,104px);font-weight:700;line-height:.9;letter-spacing:-.04em;font-variant-numeric:tabular-nums}
 .btn{display:inline-flex;align-items:center;gap:16px;min-height:60px;padding:0 30px;background:var(--ink);color:var(--paper);border:0;font:inherit;font-size:15px;letter-spacing:.14em;text-transform:uppercase;font-weight:500;cursor:pointer}
 .buy .note{flex:1 0 100%;margin:0}
-.buy .pill{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.buy .pill{margin-left:auto;background:var(--ink);color:var(--paper);border-color:var(--ink)}
 .buy .pill:hover{background:none;color:var(--ink)}
 .buy .pill:focus-visible{outline-color:var(--ink)}
+@media (max-width:760px){.buy .pill{margin-left:0}}
 .next{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:10px 32px;border-top:2px solid var(--ink);padding-block:26px 96px}
 .next b{font-size:clamp(30px,4.4vw,64px);font-weight:800;text-transform:uppercase;letter-spacing:-.04em;line-height:.9}
 </style>
@@ -350,7 +351,7 @@ a.prod:hover img{transform:scale(1.03)}
 <div class="blk"><div class="label">Bônus</div><p>Guia Universo Criativo, em PDF, para ampliar o repertório com referências de fora da arquitetura, do design e da decoração.</p></div>
 </div>
 </div>
-<div class="buy"><div class="label">Pagamento e entrega pela Hotmart</div><a class="pill" href="https://pay.hotmart.com/X109051102Y" target="_blank" rel="noopener" aria-label="Comprar o Brand Compass na Hotmart, abre em nova aba">Comprar <span aria-hidden="true">&gt;&gt;</span></a></div>
+<div class="buy"><a class="pill" href="https://pay.hotmart.com/X109051102Y" target="_blank" rel="noopener" aria-label="Comprar o Brand Compass, abre em nova aba">Comprar <span aria-hidden="true">&gt;&gt;</span></a></div>
 <a class="next" href="#launch-lab"><span class="label">Próximo produto</span><b>Launch Lab</b></a>
 </div>
 </div>
