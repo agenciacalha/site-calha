@@ -325,33 +325,186 @@ a.prod:hover img{transform:scale(1.03)}
 .price{font-size:clamp(48px,7vw,104px);font-weight:700;line-height:.9;letter-spacing:-.04em;font-variant-numeric:tabular-nums}
 .btn{display:inline-flex;align-items:center;gap:16px;min-height:60px;padding:0 30px;background:var(--ink);color:var(--paper);border:0;font:inherit;font-size:15px;letter-spacing:.14em;text-transform:uppercase;font-weight:500;cursor:pointer}
 .buy .note{flex:1 0 100%;margin:0}
-.buy .pill{margin-left:auto;background:var(--ink);color:var(--paper);border-color:var(--ink)}
-.buy .pill:hover{background:none;color:var(--ink)}
-.buy .pill:focus-visible{outline-color:var(--ink)}
+.pill.go{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.pill.go:hover{background:none;color:var(--ink)}
+.pill.go:focus-visible{outline-color:var(--ink)}
+.buy .pill{margin-left:auto}
 @media (max-width:760px){.buy .pill{margin-left:0}}
+/* Brand Compass: página de vendas. Usa os blocos do site (head, steps, tbl, pil, roles, cta) e só acrescenta o que falta. */
+.pp-hero .pill{align-self:flex-start}
+/* Hierarquia da página: rótulo em cima do título e colado nele; um só tamanho de título de seção; subtítulos em 500. */
+.bc .head{flex-direction:column;flex-wrap:nowrap;align-items:flex-start;justify-content:flex-start;gap:14px}
+.bc .head .label{padding-bottom:0;font-size:clamp(13px,1.05vw,15px)}
+.bc h2.big{font-size:clamp(30px,3.7vw,54px);max-width:18em}
+.bc .blk h3,.bc-sub{margin:0;color:var(--head);font-size:clamp(21px,2vw,27px);font-weight:500;line-height:1.1}
+.bc-two .tbl:first-child{margin-top:0}
+.bc .sec{padding-block:64px 80px}
+.bc-pt{padding-top:36px}
+.bc .st .label{display:block;margin-bottom:12px}
+/* O ponto de partida: texto corrido, o principal da página. A frase em peso 500 é a situação; a resposta segue no mesmo parágrafo. */
+.bc-ler{padding-top:44px;max-width:34em;font-size:clamp(20px,1.9vw,27px);font-weight:300;line-height:1.34;letter-spacing:-.008em}
+.bc-ler p{margin:0;text-wrap:pretty}
+.bc-ler p+p{margin-top:1.15em}
+.bc-ler b{font-weight:500}
+.bc-nb{white-space:nowrap}
+.bc-two{display:flex;flex-wrap:wrap;gap:40px 64px;align-items:flex-start;padding-top:36px}
+.bc-two>*{flex:1 1 380px;min-width:0}
+.bc-two .tbl{margin-top:14px}
+.bc-one .tr span{flex:1 1 100%}
+.bc-fecho{margin-top:44px;max-width:20em}
+.bc-pgs{display:flex;gap:24px;margin-top:48px;overflow-x:auto;scroll-snap-type:x proximity;padding-bottom:6px}
+.bc-pgs figure{flex:1 1 0;min-width:250px;scroll-snap-align:start}
+.bc-pgs img,.bc-rel img{width:100%;height:auto;aspect-ratio:9/16;border:1px solid var(--ink)}
+.bc-pgs figcaption{margin-top:12px}
+.bc-rel{display:flex;gap:20px}
+.bc-rel img{flex:1 1 0;min-width:0}
+@media (max-width:760px){.bc-rel{overflow-x:auto;scroll-snap-type:x proximity;padding-bottom:6px}.bc-rel img{flex:0 0 78%;scroll-snap-align:start}}
+.bc .tr{font-size:clamp(17px,1.3vw,19px)}
+.bc-cap{margin:14px 0 0;font-weight:300}
+.bc-bonus{border-top:3px solid var(--ink)}
+.bc .pil h3{font-size:clamp(22px,2.3vw,32px)}
+.bc-quem{display:flex;flex-wrap:wrap;gap:40px 64px;align-items:flex-start;padding-top:36px}
+.bc-quem>img{flex:0 1 340px;min-width:0;width:340px;height:auto;aspect-ratio:2/3;object-fit:cover}
+.bc-quem>div{flex:1.5 1 420px;min-width:0}
+.bc-quem .roles{margin-top:40px}
+.bc-quem .roles h3{max-width:none}
+.bc-quem .pill{margin-top:36px}
+.bc .cta{align-items:center}
+.bc .cta .big{max-width:11em}
 .next{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:10px 32px;border-top:2px solid var(--ink);padding-block:26px 96px}
 .next b{font-size:clamp(30px,4.4vw,64px);font-weight:800;text-transform:uppercase;letter-spacing:-.04em;line-height:.9}
 </style>
-<div class="page" id="p-brand-compass">
+<div class="page bc" id="p-brand-compass">
 <div class="wrap">
 <div class="pp-top label"><a href="#produtos">Voltar para produtos</a><span>Produto digital Nº 01 · Manual + análise</span></div>
-<div class="pp-hero"><div><h1 class="giant">Brand<br>Compass</h1><p class="lede">Manual de planejamento de marca para organizar a comunicação e definir as próximas ações.</p></div><img src="img/w-brand-compass.jpg" alt="Natureza-morta vista de cima, com bule branco, repolho, maçã verde, esquadro amarelo e chá derramado sobre mesa cinza"></div>
-<div class="pp-body">
-<div><div class="label">O que contempla</div><div class="tbl">
-<div class="bul"><span class="label">01</span><span>Diagnóstico</span></div>
-<div class="bul"><span class="label">02</span><span>Objetivos</span></div>
-<div class="bul"><span class="label">03</span><span>Posicionamento</span></div>
-<div class="bul"><span class="label">04</span><span>Canais</span></div>
-<div class="bul"><span class="label">05</span><span>Plano de ação</span></div>
-<div class="bul"><span class="label">06</span><span>Indicadores</span></div>
-</div></div>
+<div class="pp-hero"><div><h1 class="giant">Brand<br>Compass</h1><p class="lede">Um manual para organizar a comunicação da sua marca e uma análise individual para definir as próximas ações.</p><p class="label" style="margin:0">Para marcas de arquitetura, design e decor</p><a class="pill go" href="https://pay.hotmart.com/X109051102Y" target="_blank" rel="noopener" aria-label="Comprar o Brand Compass, abre em nova aba">Comprar <span aria-hidden="true">&gt;&gt;</span></a></div><img src="img/w-brand-compass.jpg" alt="Natureza-morta vista de cima, com bule branco, repolho, maçã verde, esquadro amarelo e chá derramado sobre mesa cinza"></div>
+</div>
+
+<section class="sec wrap">
+<div class="head"><div class="label">O ponto de partida</div><h2 class="big">Postar não é posicionar.</h2></div>
+<div class="bc-ler">
+<p><b>A sua marca publica toda semana, e os pedidos de orçamento continuam chegando só por indicação.</b> <span>Antes de mudar a frequência, vale olhar o que o conteúdo mostra: se traduz a especialidade da marca ou se apenas exibe novidades. O manual começa por esse diagnóstico, e você passa a decidir com fatos, não com opiniões.</span></p>
+<p><b>O site diz uma coisa, o Instagram diz outra, e o showroom ou a proposta comercial, uma terceira.</b> <span>A marca é uma só. A forma muda conforme o meio. A intenção e a promessa, não. Com o manual, você alinha todos os pontos de contato, da identidade visual ao atendimento, à mesma promessa.</span></p>
+<p><b>O cliente gosta do que vê, e na hora do orçamento a conversa termina no preço.</b> <span>Quando ele não sabe dizer por que a sua marca e não a do lado, só resta comparar valores. Muitas vezes o diferencial existe e ninguém disse qual é. Você sai do manual com o posicionamento escrito em quatro partes: para quem, o que entrega, por que é diferente e qual é a prova.</span></p>
+<p><b>A cada lançamento, a campanha começa do zero.</b> <span>Mudam a cara, o tom e a aposta, e nada se acumula de uma ação para a outra. Com editoriais definidos, direção visual descrita e um cronograma de 90 dias, cada campanha continua o que a anterior construiu.</span></p>
+</div>
+</section>
+
+<section class="olive txt wrap"><p>Nenhuma dessas situações se resolve publicando mais. Elas se resolvem decidindo antes para quem a marca fala, o que ela promete e o que vem primeiro.</p></section>
+
+<section class="sec wrap">
+<div class="head"><div class="label">O que é</div><h2 class="big">O manual dá o método. A análise olha para a sua marca.</h2></div>
+<div class="bc-two">
+<div class="blk"><h3>O manual</h3><p>O método da Calha, traduzido para você aplicar com autonomia. São 53 páginas e 17 capítulos, do diagnóstico ao cronograma de 90 dias, com exercícios "Na prática" e exemplos do segmento: escritório de interiores, especificadores, showroom, marcenaria.</p></div>
+<div class="blk"><h3>A análise personalizada</h3><p>Um relatório individual sobre a sua marca, com leitura, prioridades e próximos passos. Você conta como a marca funciona hoje, em um formulário, e recebe o PDF por e-mail em até 7 dias úteis.</p></div>
+</div>
+<p class="lede bc-fecho">Você faz, com o método da Calha.</p>
+</section>
+
+<section class="sec wrap" style="padding-top:8px">
+<div class="head"><div class="label">Como funciona</div><h2 class="big">Um plano de 90 dias para a sua marca, em cinco passos.</h2></div>
+<div class="steps bc-pt">
+<div class="st"><span class="label">01</span><h3>Receba o manual e o bônus</h3><p>Com o guia da análise, ficam disponíveis em PDF assim que o pagamento é aprovado.</p></div>
+<div class="st"><span class="label">02</span><h3>Avance no seu ritmo</h3><p>Os capítulos 01 a 05 do manual já adiantam metade das respostas da análise.</p></div>
+<div class="st"><span class="label">03</span><h3>Conte sobre a sua marca</h3><p>O formulário leva de 35 a 50 minutos, e quase metade das respostas obrigatórias é só de marcar.</p></div>
+<div class="st"><span class="label">04</span><h3>Veja a análise da sua marca</h3><p>O relatório chega por <span class="bc-nb">e-mail</span> em até 7 dias úteis depois do envio do formulário.</p></div>
+<div class="st"><span class="label">05</span><h3>Saiba o que fazer primeiro</h3><p>O relatório e o cronograma do manual organizam os próximos 90 dias.</p></div>
+</div>
+</section>
+
+<section class="sec wrap" style="padding-top:8px">
+<div class="head"><div class="label">Dentro do manual</div><h2 class="big">O que o manual resolve, parte por parte.</h2></div>
+<div class="tbl">
+<div class="tr"><b>Onde a marca está e aonde quer chegar</b><span>Diagnóstico. Capítulos 01 a 05: diagnóstico integrado, sínteses e metas, forças e fragilidades, pesquisa de mercado e análise de concorrentes. Você sai com fatos reunidos e metas verificáveis.</span></div>
+<div class="tr"><b>A frase que posiciona a sua marca</b><span>Posicionamento e identidade. Capítulos 06 a 09: Golden Circle e narrativa, tipografia e cores, personalidade e tom de voz, manifesto. Você sai com a frase de posicionamento, três pilares e regras de linguagem.</span></div>
+<div class="tr"><b>O que dizer, como mostrar e por onde o cliente passa</b><span>Comunicação e experiência. Capítulos 10 a 14: editoriais, direção visual, físico e digital, personas e funil, experiência de marca. Você sai com os editoriais da marca, o briefing das imagens e o percurso do cliente entre os canais.</span></div>
+<div class="tr"><b>Um cronograma de 90 dias</b><span>Execução. Capítulos 15 a 17: cronograma de execução, checklist de branding 2027 e conteúdo que gera autoridade. Você sai com as ações ordenadas por impacto e esforço.</span></div>
+</div>
+<div class="bc-pgs">
+<figure><img src="img/bc-manual-04.jpg" width="900" height="1600" loading="lazy" alt="Página 04 do manual: Antes de mudar a marca, olhe para o negócio como um todo. Quatro blocos: negócio, público, comunicação e experiência."><figcaption class="label">Capítulo 01 · Diagnóstico integrado</figcaption></figure>
+<figure><img src="img/bc-manual-16.png" width="900" height="1600" loading="lazy" alt="Página 16 do manual: Escreva seu posicionamento. Quatro passos: para quem, o que entregamos, por que é diferente e prova."><figcaption class="label">Capítulo 06 · Golden Circle e narrativa</figcaption></figure>
+<figure><img src="img/bc-manual-45.jpg" width="900" height="1600" loading="lazy" alt="Página 45 do manual: Priorize sem desperdiçar recursos. Quadro de impacto e esforço em quatro partes."><figcaption class="label">Capítulo 15 · Cronograma de execução</figcaption></figure>
+</div>
+<div class="buy" style="margin-top:56px"><a class="pill go" href="https://pay.hotmart.com/X109051102Y" target="_blank" rel="noopener" aria-label="Comprar o Brand Compass, abre em nova aba">Comprar <span aria-hidden="true">&gt;&gt;</span></a></div>
+</section>
+
+<section class="sec wrap" style="padding-top:8px">
+<div class="head"><div class="label">A análise personalizada</div><h2 class="big">Um relatório sobre a sua marca.</h2></div>
+<div class="bc-two">
 <div>
-<div class="blk"><div class="label">Entregáveis</div><p>Manual com exercícios e checklists. Relatório de análise individual por formulário e IA, sem consultoria recorrente.</p></div>
-<div class="blk"><div class="label">Análise personalizada</div><p>Inclui análise personalizada da empresa no momento pós-compra.</p></div>
-<div class="blk"><div class="label">Bônus</div><p>Guia Universo Criativo, em PDF, para ampliar o repertório com referências de fora da arquitetura, do design e da decoração.</p></div>
+<div class="tbl">
+<div class="tr"><b>O que a sua marca comunica hoje</b><span>Diagnóstico dos pontos de contato que você informou.</span></div>
+<div class="tr"><b>Metas com prazo</b><span>Objetivos: seus desejos reescritos como metas verificáveis.</span></div>
+<div class="tr"><b>Uma frase de posicionamento</b><span>Com pilares e arquétipo sugeridos, e a justificativa de cada escolha.</span></div>
+<div class="tr"><b>O que manter, ajustar ou pausar</b><span>Canal por canal, com editoriais sugeridos.</span></div>
+<div class="tr"><b>As ações dos próximos 90 dias</b><span>Plano de ação ordenado por impacto e esforço.</span></div>
+<div class="tr"><b>Como saber se está funcionando</b><span>Indicadores para acompanhar todo mês.</span></div>
+</div>
+<p class="end">O relatório aponta caminhos e prioridades. As decisões continuam sendo suas.</p>
+</div>
+<figure>
+<div class="bc-rel"><img src="img/bc-relatorio-06.png" width="720" height="1280" loading="lazy" alt="Página do relatório de exemplo: a marca em uma frase, com para quem, o que entrega, por que é diferente e prova."><img src="img/bc-relatorio-09.png" width="720" height="1280" loading="lazy" alt="Página do relatório de exemplo: plano de 90 dias em quatro etapas, com impacto e esforço de cada ação."></div>
+<figcaption class="bc-cap">Duas páginas do relatório de exemplo, feito com o escritório de interiores fictício do manual.</figcaption>
+</figure>
+</div>
+</section>
+
+<section class="sec wrap" style="padding-top:8px">
+<div class="head"><h2 class="big">Para quem é. E para quem não é.</h2></div>
+<div class="bc-two bc-one">
+<div>
+<h3 class="bc-sub">É para</h3>
+<div class="tbl">
+<div class="tr"><span>Escritórios de arquitetura e interiores, indústrias, lojas e showrooms, marcenarias, marmorarias e estúdios de design de produto.</span></div>
+<div class="tr"><span>Quem cuida da comunicação da marca, ou orienta quem cuida, e quer decidir com método.</span></div>
+<div class="tr"><span>Marcas que já comunicam e querem coerência entre o que são, o que dizem e o que entregam.</span></div>
 </div>
 </div>
-<div class="buy"><a class="pill" href="https://pay.hotmart.com/X109051102Y" target="_blank" rel="noopener" aria-label="Comprar o Brand Compass, abre em nova aba">Comprar <span aria-hidden="true">&gt;&gt;</span></a></div>
+<div>
+<h3 class="bc-sub">Não é para</h3>
+<div class="tbl">
+<div class="tr"><span>Quem procura consultoria recorrente ou reuniões de acompanhamento.</span></div>
+<div class="tr"><span>Quem espera receber identidade visual, site ou conteúdo prontos.</span></div>
+<div class="tr"><span>Quem prefere que a Calha faça todo o trabalho. Para isso existem os serviços da agência.</span></div>
+</div>
+<a class="pill" href="#servicos" style="margin-top:28px">Ver serviços <span aria-hidden="true">&gt;&gt;</span></a>
+</div>
+</div>
+</section>
+
+<section class="sec wrap" style="padding-top:8px">
+<div class="bc-bonus"><div class="pil"><h3>Bônus</h3><p>Guia Universo Criativo, em PDF, para ampliar o repertório com referências de fora da arquitetura, do design e da decoração.</p></div></div>
+</section>
+
+<section class="sec wrap" style="padding-top:8px">
+<div class="head"><div class="label">Quem faz</div><h2 class="big">Por trás do método</h2></div>
+<div class="bc-quem">
+<img src="img/w-socios.jpg" loading="lazy" alt="Um homem e uma mulher diante de um espelho de camarim com lâmpadas redondas; ele marca o espelho com um pincel">
+<div>
+<p class="lede">O Brand Compass reúne o que a Calha aprendeu em cinco anos de trabalho com marcas de arquitetura, design e decor.</p>
+<div class="roles">
+<div><h3>Nathaly Domiciano</h3><p>Designer multidisciplinar, diretora criativa, curadora e especialista em Design de Superfícies e Interiores. Atua na construção de estratégias, narrativas e conceitos criativos, conectando design, comportamento, cultura e inteligência de mercado.</p></div>
+<div><h3>Claudio Barboza</h3><p>Fotógrafo e Designer Think, atua no planejamento estratégico, na construção de identidades visuais e no desenvolvimento de estratégias de comunicação, conectando criatividade, gestão e execução nos ambientes físico e digital.</p></div>
+</div>
+<a class="pill" href="#agencia">Conheça a agência <span aria-hidden="true">&gt;&gt;</span></a>
+</div>
+</div>
+</section>
+
+<section class="sec wrap" style="padding-top:8px">
+<div class="head"><h2 class="big">Dúvidas</h2></div>
+<div class="tbl" style="margin-top:0;border-top:0">
+<div class="tr"><b>Preciso de uma equipe de marketing?</b><span>Não. O manual traz exercícios para fazer por conta própria, e o plano do relatório considera o tamanho da sua equipe e o tempo que você tem por semana.</span></div>
+<div class="tr"><b>Quanto tempo leva?</b><span>O cronograma do manual organiza 90 dias de implementação. O formulário da análise leva de 35 a 50 minutos.</span></div>
+<div class="tr"><b>Como a análise é feita?</b><span>Você preenche um formulário e informa os links da marca. A Calha analisa as respostas com apoio de inteligência artificial e envia um relatório individual, escrito a partir do que você enviou.</span></div>
+<div class="tr"><b>Tem reunião ou acompanhamento?</b><span>Não. A análise é uma entrega única, em PDF, por e-mail.</span></div>
+<div class="tr"><b>Substitui uma agência ou uma identidade visual nova?</b><span>Não. O Brand Compass organiza as decisões de marca e serve de direção para quem for executar, na sua equipe ou fora dela. Ele não cria identidade visual, site ou conteúdo.</span></div>
+<div class="tr"><b>E se eu comprar e não for para a minha marca?</b><span>Você pode desistir da compra em até 7 dias e receber o valor de volta.</span></div>
+</div>
+</section>
+
+<div class="wrap">
+<div class="cta"><h2 class="big">Toda marca é uma construção contínua.</h2><a class="pill go" href="https://pay.hotmart.com/X109051102Y" target="_blank" rel="noopener" aria-label="Comprar o Brand Compass, abre em nova aba">Comprar <span aria-hidden="true">&gt;&gt;</span></a></div>
 <a class="next" href="#launch-lab"><span class="label">Próximo produto</span><b>Launch Lab</b></a>
 </div>
 </div>
